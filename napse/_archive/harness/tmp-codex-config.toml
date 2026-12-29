@@ -1,0 +1,20 @@
+
+[mcp_servers.chavess-vps]
+command = "bash"
+args = ["-lc", "cd '/home/test/chavess' && pnpm chavess mcp serve"]
+
+[mcp_servers.chavess-desktop]
+command = "ssh"
+args = [
+  "-T",
+  "-p",
+  "2222",
+  "desktopuser@127.0.0.1",
+  "powershell",
+  "-NoLogo",
+  "-NoProfile",
+  "-ExecutionPolicy",
+  "Bypass",
+  "-File",
+  'C:\Users\Usuário\Desktop\herness\run-chavess-mcp.ps1',
+]

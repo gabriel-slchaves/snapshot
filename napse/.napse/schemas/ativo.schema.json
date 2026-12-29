@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:napse:schemas:ativo:v0",
+  "title": "Ativo",
+  "description": "Contrato mínimo de um ativo conhecido pela operação Napse.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "nome": { "type": "string", "minLength": 1 },
+    "caminho": { "type": "string", "minLength": 1 },
+    "tipo": { "type": "string", "minLength": 1 },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ativo",
+        "legado",
+        "congelado",
+        "arquivado",
+        "candidato_a_reaproveitamento",
+        "precisa_de_auditoria"
+      ]
+    },
+    "prioridade": { "type": "string", "enum": ["p0", "p1", "p2", "p3"] },
+    "origem": { "type": "string", "minLength": 1 },
+    "projeto_relacionado": { "type": ["string", "null"] },
+    "evidencias": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "riscos": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "duvidas": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "criado_em": { "type": "string", "format": "date-time" },
+    "atualizado_em": { "type": "string", "format": "date-time" }
+  },
+  "required": [
+    "id",
+    "nome",
+    "caminho",
+    "tipo",
+    "status",
+    "prioridade",
+    "origem",
+    "projeto_relacionado",
+    "evidencias",
+    "riscos",
+    "duvidas",
+    "criado_em",
+    "atualizado_em"
+  ]
+}

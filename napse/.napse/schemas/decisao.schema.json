@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:napse:schemas:decisao:v0",
+  "title": "Decisão",
+  "description": "Contrato mínimo de uma decisão registrada pela operação Napse.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "titulo": { "type": "string", "minLength": 1 },
+    "contexto": { "type": "string", "minLength": 1 },
+    "decisao": { "type": "string", "minLength": 1 },
+    "motivo": { "type": "string", "minLength": 1 },
+    "consequencias": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "status": { "type": "string", "enum": ["proposta", "aceita", "rejeitada", "substituida"] },
+    "projeto_relacionado": { "type": ["string", "null"] },
+    "evidencias": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "criado_em": { "type": "string", "format": "date-time" },
+    "atualizado_em": { "type": "string", "format": "date-time" }
+  },
+  "required": [
+    "id",
+    "titulo",
+    "contexto",
+    "decisao",
+    "motivo",
+    "consequencias",
+    "status",
+    "projeto_relacionado",
+    "evidencias",
+    "criado_em",
+    "atualizado_em"
+  ]
+}

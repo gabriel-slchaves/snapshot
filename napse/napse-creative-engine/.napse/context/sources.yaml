@@ -1,0 +1,61 @@
+schema_version: 1
+snapshot:
+  generated_on: "2026-12-28"
+  repository: "Napse-Digital/napse-creative-engine"
+  branch: "main"
+  commit: "bfff4fffab29f11bdb6d2a658d1025284620819f"
+sources:
+  - id: product-overview
+    authority: "definição atual de produto e interface"
+    path: "README.md"
+    uri: "https://github.com/Napse-Digital/napse-creative-engine/blob/main/README.md"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: current-experience
+    authority: "fluxo declarado do Creative Studio 2.0"
+    path: "docs/CREATIVE-STUDIO-2.md"
+    uri: "https://github.com/Napse-Digital/napse-creative-engine/blob/main/docs/CREATIVE-STUDIO-2.md"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: product-architecture
+    authority: "arquitetura e domínios de produto; contém baseline histórico e seção atual"
+    path: "docs/architecture.md"
+    uri: "https://github.com/Napse-Digital/napse-creative-engine/blob/main/docs/architecture.md"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: change-original-workspace
+    authority: "baseline bootstrap original, parcialmente supersedida pelo CHG-0002"
+    path: "docs/engineering/changes/CHG-0001-reference-library-workspace.md"
+    uri: "https://github.com/Napse-Digital/napse-creative-engine/blob/main/docs/engineering/changes/CHG-0001-reference-library-workspace.md"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: change-creative-studio
+    authority: "revisão do fluxo URL-led com LLM; aceitação pendente"
+    path: "docs/engineering/changes/CHG-0002-ai-creative-studio.md"
+    uri: "https://github.com/Napse-Digital/napse-creative-engine/blob/main/docs/engineering/changes/CHG-0002-ai-creative-studio.md"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: execution-notes-archive
+    authority: "historical local execution notes for the superseded workspace concept"
+    path: "docs/engineering/records/CHG-0001-reference-library-execution-notes.md"
+    uri: "https://github.com/Napse-Digital/napse-creative-engine/blob/main/docs/engineering/records/CHG-0001-reference-library-execution-notes.md"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: generation-endpoint
+    authority: "implementação da chamada LLM e geração de entregáveis"
+    path: "app/api/generate/route.ts"
+    uri: "https://github.com/Napse-Digital/napse-creative-engine/blob/main/app/api/generate/route.ts"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: environment-contract
+    authority: "variáveis necessárias para os providers"
+    path: ".env.example"
+    uri: "https://github.com/Napse-Digital/napse-creative-engine/blob/main/.env.example"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: site-inspection
+    authority: "inspeção de URLs e limites de rede"
+    path: "app/api/inspect/route.ts"
+    uri: "https://github.com/Napse-Digital/napse-creative-engine/blob/main/app/api/inspect/route.ts"
+    ref: "main"
+    verified_on: "2026-12-28"

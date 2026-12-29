@@ -1,0 +1,8 @@
+fix: replace whileInView with animate to fix invisible sections
+
+Motion.div elements with whileInView were stuck at opacity:0 in
+some browser conditions because the IntersectionObserver never
+fired. Animating on mount guarantees all sections are visible.
+
+Also added explicit opacity:1 to staggerContainer variants so the
+parent does not become invisible itself.

@@ -1,0 +1,318 @@
+{
+  "gerado_em": "2026-07-06T15:26:35-03:00",
+  "ativos": [
+    {
+      "nome": "ClinicCortex",
+      "caminho": "ClinicCortex",
+      "tecnologias_detectadas": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "NestJS",
+        "LangGraph",
+        "PostgreSQL",
+        "Redis",
+        "BullMQ",
+        "Docker",
+        "Ansible",
+        "Terraform",
+        "GitHub Actions"
+      ],
+      "manifests": [
+        "ClinicCortex/package.json",
+        "ClinicCortex/pnpm-lock.yaml",
+        "ClinicCortex/Dockerfile",
+        "ClinicCortex/docker-compose.yml"
+      ],
+      "testes_detectados": [
+        "scripts check, check:cortexos e test:cortexos em package.json",
+        "arquivos de teste no backend"
+      ],
+      "infra_detectada": [
+        "ClinicCortex/.github/workflows",
+        "ClinicCortex/deploy",
+        "ClinicCortex/docker",
+        "ClinicCortex/infra"
+      ],
+      "dependencias_instaladas": [
+        "ClinicCortex/node_modules",
+        "ClinicCortex/.pnpm-store",
+        "ClinicCortex/.corepack"
+      ],
+      "artefatos_compilados": [
+        "ClinicCortex/dist",
+        "ClinicCortex/cortexos-api/dist"
+      ],
+      "documentacao_relevante": [
+        "ClinicCortex/docs/MVP.md",
+        "ClinicCortex/docs/adr"
+      ],
+      "observacoes": [
+        "Repositório Git na branch homolog com 107 alterações locais.",
+        "Os arquivos .env foram localizados apenas por nome e não foram lidos."
+      ]
+    },
+    {
+      "nome": "CortexOS",
+      "caminho": "CortexOS",
+      "tecnologias_detectadas": [
+        "TypeScript",
+        "Express",
+        "LangGraph",
+        "MCP",
+        "Docker"
+      ],
+      "manifests": [
+        "CortexOS/docker-compose.yml",
+        "CortexOS/langgraph-api/package.json",
+        "CortexOS/langgraph-api/package-lock.json",
+        "CortexOS/langgraph-api/Dockerfile"
+      ],
+      "testes_detectados": [
+        "CortexOS/langgraph-api/tests/agent.test.ts"
+      ],
+      "infra_detectada": [
+        "CortexOS/docker-compose.yml",
+        "CortexOS/docker-compose.langgraph-platform.yml"
+      ],
+      "dependencias_instaladas": [
+        "CortexOS/langgraph-api/node_modules"
+      ],
+      "artefatos_compilados": [
+        "CortexOS/langgraph-api/dist"
+      ],
+      "documentacao_relevante": [
+        "CortexOS/ARQUIVADO.md",
+        "CortexOS/README.md"
+      ],
+      "observacoes": [
+        "Experimento explicitamente arquivado e diferente do CortexOS conceitual.",
+        "O arquivo .env foi localizado apenas por nome e não foi lido."
+      ]
+    },
+    {
+      "nome": "MedCortex",
+      "caminho": "MedCortex",
+      "tecnologias_detectadas": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "NestJS",
+        "LangGraph",
+        "PostgreSQL",
+        "Redis",
+        "BullMQ",
+        "Docker",
+        "Ansible",
+        "Terraform",
+        "GitHub Actions"
+      ],
+      "manifests": [
+        "MedCortex/package.json",
+        "MedCortex/pnpm-lock.yaml",
+        "MedCortex/pnpm-workspace.yaml",
+        "MedCortex/Dockerfile",
+        "MedCortex/docker-compose.yml",
+        "MedCortex/packages/cortexos-contracts/package.json"
+      ],
+      "testes_detectados": [
+        "scripts check:api, check:contracts, test:api e test:contracts em package.json"
+      ],
+      "infra_detectada": [
+        "MedCortex/.github/workflows",
+        "MedCortex/deploy",
+        "MedCortex/docker",
+        "MedCortex/infra"
+      ],
+      "dependencias_instaladas": [
+        "MedCortex/node_modules"
+      ],
+      "artefatos_compilados": [
+        "MedCortex/apps/medcortex-api/dist"
+      ],
+      "documentacao_relevante": [
+        "MedCortex/README.md",
+        "MedCortex/docs/MVP.md",
+        "MedCortex/docs/adr"
+      ],
+      "observacoes": [
+        "Fork documentado do ClinicCortex, sem metadados Git nesta cópia.",
+        "Os arquivos .env foram localizados apenas por nome e não foram lidos."
+      ]
+    },
+    {
+      "nome": "naf-sdk",
+      "caminho": "naf-sdk",
+      "tecnologias_detectadas": [
+        "Python 3.12",
+        "uv",
+        "Pydantic",
+        "LangGraph",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis",
+        "Qdrant",
+        "Neo4j",
+        "Next.js",
+        "TypeScript",
+        "Docker",
+        "Alembic",
+        "pytest",
+        "Ruff",
+        "Pyright"
+      ],
+      "manifests": [
+        "naf-sdk/pyproject.toml",
+        "naf-sdk/uv.lock",
+        "naf-sdk/apps/web/package.json",
+        "naf-sdk/apps/web/pnpm-lock.yaml",
+        "naf-sdk/infra/compose/docker-compose.yml"
+      ],
+      "testes_detectados": [
+        "naf-sdk/tests/unit",
+        "naf-sdk/tests/integration",
+        "naf-sdk/tests/contract",
+        "naf-sdk/tests/e2e",
+        "naf-sdk/tests/evals"
+      ],
+      "infra_detectada": [
+        "naf-sdk/infra/compose",
+        "naf-sdk/infra/docker",
+        "naf-sdk/infra/migrations",
+        "naf-sdk/infra/ci"
+      ],
+      "dependencias_instaladas": [
+        "naf-sdk/apps/web/.next/standalone/node_modules"
+      ],
+      "artefatos_compilados": [
+        "naf-sdk/apps/web/.next",
+        "naf-sdk/.pytest_cache",
+        "naf-sdk/.ruff_cache",
+        "diretórios __pycache__"
+      ],
+      "documentacao_relevante": [
+        "naf-sdk/README.md",
+        "naf-sdk/AGENTS.md",
+        "naf-sdk/CLAUDE.md",
+        "naf-sdk/.napse/context",
+        "naf-sdk/docs/adr"
+      ],
+      "observacoes": [
+        "Não possui metadados Git nesta cópia.",
+        "O arquivo .env e o arquivo .mcp.json foram localizados apenas por nome e não foram lidos."
+      ]
+    },
+    {
+      "nome": "Napse Agents",
+      "caminho": "Napse Agents",
+      "tecnologias_detectadas": [
+        "Python 3.12",
+        "uv",
+        "Pydantic",
+        "LangGraph",
+        "FastAPI",
+        "Next.js",
+        "TypeScript",
+        "documentação Markdown"
+      ],
+      "manifests": [
+        "Napse Agents/naf-sdk-web/pyproject.toml",
+        "Napse Agents/naf-sdk-web/uv.lock",
+        "Napse Agents/naf-sdk-web/apps/web/package.json",
+        "Napse Agents/naf-sdk-web/apps/web/pnpm-lock.yaml"
+      ],
+      "testes_detectados": [
+        "Napse Agents/naf-sdk-web/tests/unit",
+        "Napse Agents/naf-sdk-web/tests/integration",
+        "Napse Agents/naf-sdk-web/tests/contract",
+        "Napse Agents/naf-sdk-web/tests/e2e",
+        "Napse Agents/naf-sdk-web/tests/evals"
+      ],
+      "infra_detectada": [
+        "Napse Agents/naf-sdk-web/.github/workflows",
+        "Napse Agents/naf-sdk-web/infra"
+      ],
+      "dependencias_instaladas": [
+        "Napse Agents/naf-sdk-web/.venv"
+      ],
+      "artefatos_compilados": [
+        "Napse Agents/naf-sdk-web/.pytest_cache",
+        "Napse Agents/naf-sdk-web/.ruff_cache",
+        "diretórios __pycache__"
+      ],
+      "documentacao_relevante": [
+        "Napse Agents/naf-sdk-web/README.md",
+        "Napse Agents/napse-knowledge-system/INVENTORY.md",
+        "Napse Agents/napse-knowledge-system/PATTERN-SYSTEM.md"
+      ],
+      "observacoes": [
+        "O worktree naf-sdk-web possui referência Git quebrada.",
+        "A .venv existente também não inicia porque depende de um ambiente de execução ausente.",
+        "O arquivo .mcp.json foi localizado apenas por nome e não foi lido."
+      ]
+    },
+    {
+      "nome": "Napse Lab",
+      "caminho": "Napse Lab",
+      "tecnologias_detectadas": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "documentação Markdown"
+      ],
+      "manifests": [],
+      "testes_detectados": [],
+      "infra_detectada": [],
+      "dependencias_instaladas": [],
+      "artefatos_compilados": [],
+      "documentacao_relevante": [
+        "Napse Lab/README.md",
+        "Napse Lab/STRATEGY.md",
+        "Napse Lab/OFFERS.md",
+        "Napse Lab/OPS-MAP.md"
+      ],
+      "observacoes": [
+        "Protótipos estáticos sem processo de compilação detectado."
+      ]
+    },
+    {
+      "nome": "_archive",
+      "caminho": "_archive",
+      "tecnologias_detectadas": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Vite",
+        "Vitest",
+        "MCP",
+        "Docker"
+      ],
+      "manifests": [
+        "_archive/cliniccortex_v1/package.json",
+        "_archive/cliniccortex_v1/pnpm-lock.yaml",
+        "_archive/harness/chavess/package.json",
+        "_archive/harness/chavess/pnpm-lock.yaml"
+      ],
+      "testes_detectados": [
+        "scripts typecheck e test no Chavess"
+      ],
+      "infra_detectada": [
+        "_archive/harness/Dockerfile",
+        "_archive/cliniccortex_v1/Dockerfile"
+      ],
+      "dependencias_instaladas": [
+        "_archive/harness/chavess/node_modules"
+      ],
+      "artefatos_compilados": [
+        "_archive/harness/chavess/ui/dist"
+      ],
+      "documentacao_relevante": [
+        "_archive/harness/chavess/README.md",
+        "_archive/harness/chavess/.chavess/context"
+      ],
+      "observacoes": [
+        "Contém um repositório Git limpo e artefatos gerados dentro de uma área declarada como arquivo histórico."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1065 @@
+{
+  "id_execucao": "inventory-agent-dia-03",
+  "gerado_em": "2026-07-06T20:12:23.056766+00:00",
+  "raiz": "C:\\Users\\User\\Desktop\\napse",
+  "agente": "inventory_agent_v0",
+  "modo": "somente_leitura",
+  "profundidade_maxima": 5,
+  "pastas_relevantes": [
+    ".agents",
+    ".napse",
+    "ClinicCortex",
+    "CortexOS",
+    "MedCortex",
+    "Napse Agents",
+    "Napse Lab",
+    "_archive",
+    "naf-sdk"
+  ],
+  "manifests": [
+    "ClinicCortex/.github/workflows/ci.yml",
+    "ClinicCortex/.github/workflows/deploy-edge-homolog.yml",
+    "ClinicCortex/.github/workflows/deploy-edge-production.yml",
+    "ClinicCortex/.github/workflows/deploy-homolog.yml",
+    "ClinicCortex/.github/workflows/deploy-production.yml",
+    "ClinicCortex/Dockerfile",
+    "ClinicCortex/cortexos-api/Dockerfile",
+    "ClinicCortex/deploy/hostinger/docker-compose.yml",
+    "ClinicCortex/docker-compose.yml",
+    "ClinicCortex/package.json",
+    "ClinicCortex/pnpm-lock.yaml",
+    "CortexOS/docker-compose.yml",
+    "CortexOS/langgraph-api/Dockerfile",
+    "CortexOS/langgraph-api/package-lock.json",
+    "CortexOS/langgraph-api/package.json",
+    "MedCortex/.github/workflows/ci.yml",
+    "MedCortex/.github/workflows/deploy-edge-homolog.yml",
+    "MedCortex/.github/workflows/deploy-edge-production.yml",
+    "MedCortex/.github/workflows/deploy-homolog.yml",
+    "MedCortex/.github/workflows/deploy-production.yml",
+    "MedCortex/Dockerfile",
+    "MedCortex/apps/medcortex-api/Dockerfile",
+    "MedCortex/deploy/hostinger/docker-compose.yml",
+    "MedCortex/docker-compose.yml",
+    "MedCortex/package.json",
+    "MedCortex/packages/cortexos-contracts/package.json",
+    "MedCortex/pnpm-lock.yaml",
+    "MedCortex/pnpm-workspace.yaml",
+    "Napse Agents/naf-sdk-web/.github/workflows/ci.yml",
+    "Napse Agents/naf-sdk-web/apps/api/pyproject.toml",
+    "Napse Agents/naf-sdk-web/apps/mcp/pyproject.toml",
+    "Napse Agents/naf-sdk-web/apps/web/package.json",
+    "Napse Agents/naf-sdk-web/apps/web/pnpm-lock.yaml",
+    "Napse Agents/naf-sdk-web/apps/web/pnpm-workspace.yaml",
+    "Napse Agents/naf-sdk-web/apps/worker/pyproject.toml",
+    "Napse Agents/naf-sdk-web/infra/compose/docker-compose.yml",
+    "Napse Agents/naf-sdk-web/packages/cli/pyproject.toml",
+    "Napse Agents/naf-sdk-web/packages/connectors/pyproject.toml",
+    "Napse Agents/naf-sdk-web/packages/core/pyproject.toml",
+    "Napse Agents/naf-sdk-web/packages/napse-core/pyproject.toml",
+    "Napse Agents/naf-sdk-web/packages/shared/pyproject.toml",
+    "Napse Agents/naf-sdk-web/pyproject.toml",
+    "Napse Agents/naf-sdk-web/uv.lock",
+    "_archive/cliniccortex_v1/Dockerfile",
+    "_archive/cliniccortex_v1/package.json",
+    "_archive/cliniccortex_v1/pnpm-lock.yaml",
+    "_archive/harness/Dockerfile",
+    "_archive/harness/chavess/cli/package.json",
+    "_archive/harness/chavess/package.json",
+    "_archive/harness/chavess/pnpm-lock.yaml",
+    "_archive/harness/chavess/pnpm-workspace.yaml",
+    "_archive/harness/chavess/server/package.json",
+    "_archive/harness/chavess/ui/package.json",
+    "naf-sdk/apps/api/pyproject.toml",
+    "naf-sdk/apps/mcp/pyproject.toml",
+    "naf-sdk/apps/web/package.json",
+    "naf-sdk/apps/web/pnpm-lock.yaml",
+    "naf-sdk/apps/web/pnpm-workspace.yaml",
+    "naf-sdk/apps/worker/pyproject.toml",
+    "naf-sdk/infra/compose/docker-compose.yml",
+    "naf-sdk/packages/cli/pyproject.toml",
+    "naf-sdk/packages/connectors/pyproject.toml",
+    "naf-sdk/packages/core/pyproject.toml",
+    "naf-sdk/packages/napse-core/pyproject.toml",
+    "naf-sdk/packages/shared/pyproject.toml",
+    "naf-sdk/pyproject.toml",
+    "naf-sdk/uv.lock"
+  ],
+  "documentacao": [
+    ".napse/audits/day-01-foundation-report.md",
+    ".napse/audits/day-02-workspace-audit-report.md",
+    ".napse/decisions/0001-fonte-da-verdade-local.md",
+    ".napse/decisions/0002-idioma-operacional-pt-br.md",
+    ".napse/decisions/0003-fonte-canonica-naf-sdk-inventory-agent.md",
+    ".napse/outputs/inventory-v0.md",
+    ".napse/outputs/prompt-inventory-agent-v0.md",
+    "ClinicCortex/.agent/skills/openspec-apply-change/SKILL.md",
+    "ClinicCortex/.agent/skills/openspec-archive-change/SKILL.md",
+    "ClinicCortex/.agent/skills/openspec-explore/SKILL.md",
+    "ClinicCortex/.agent/skills/openspec-propose/SKILL.md",
+    "ClinicCortex/.agent/workflows/opsx-apply.md",
+    "ClinicCortex/.agent/workflows/opsx-archive.md",
+    "ClinicCortex/.agent/workflows/opsx-explore.md",
+    "ClinicCortex/.agent/workflows/opsx-propose.md",
+    "ClinicCortex/.codex/skills/openspec-apply-change/SKILL.md",
+    "ClinicCortex/.codex/skills/openspec-archive-change/SKILL.md",
+    "ClinicCortex/.codex/skills/openspec-explore/SKILL.md",
+    "ClinicCortex/.codex/skills/openspec-propose/SKILL.md",
+    "ClinicCortex/README.whatsapp.md",
+    "ClinicCortex/deploy/nginx/README.md",
+    "ClinicCortex/docker/dev-certs/README.md",
+    "ClinicCortex/docs/MVP.md",
+    "ClinicCortex/docs/Termos de uso.md",
+    "ClinicCortex/docs/adr/0001-postgres-supabase-retirement.md",
+    "ClinicCortex/docs/adr/0002-local-identity-access.md",
+    "ClinicCortex/docs/cliniccortex-documentacao-completa.md",
+    "ClinicCortex/docs/cortexos-event-driven-architecture.md",
+    "ClinicCortex/docs/langgraph-postgres-production-plan.md",
+    "ClinicCortex/docs/supabase-retirement-inventory.md",
+    "ClinicCortex/ideas.md",
+    "ClinicCortex/infra/runbooks/incident-webhooks.md",
+    "ClinicCortex/infra/runbooks/nginx-edge-cicd-checklist.md",
+    "ClinicCortex/infra/runbooks/postgres-backup-restore.md",
+    "ClinicCortex/infra/runbooks/queues-and-redis.md",
+    "ClinicCortex/infra/runbooks/rollback.md",
+    "ClinicCortex/openspec/changes/langgraph-postgres-production-runtime/design.md",
+    "ClinicCortex/openspec/changes/langgraph-postgres-production-runtime/proposal.md",
+    "ClinicCortex/openspec/changes/langgraph-postgres-production-runtime/tasks.md",
+    "CortexOS/.harness/AGENTS.md",
+    "CortexOS/.harness/LEARNINGS.md",
+    "CortexOS/.harness/progress.md",
+    "CortexOS/ARQUIVADO.md",
+    "CortexOS/README.md",
+    "CortexOS/docs/docker-openclaw-langgraph.md",
+    "MedCortex/.agent/skills/openspec-apply-change/SKILL.md",
+    "MedCortex/.agent/skills/openspec-archive-change/SKILL.md",
+    "MedCortex/.agent/skills/openspec-explore/SKILL.md",
+    "MedCortex/.agent/skills/openspec-propose/SKILL.md",
+    "MedCortex/.agent/workflows/opsx-apply.md",
+    "MedCortex/.agent/workflows/opsx-archive.md",
+    "MedCortex/.agent/workflows/opsx-explore.md",
+    "MedCortex/.agent/workflows/opsx-propose.md",
+    "MedCortex/.codex/skills/openspec-apply-change/SKILL.md",
+    "MedCortex/.codex/skills/openspec-archive-change/SKILL.md",
+    "MedCortex/.codex/skills/openspec-explore/SKILL.md",
+    "MedCortex/.codex/skills/openspec-propose/SKILL.md",
+    "MedCortex/.napse/progress.md",
+    "MedCortex/README.md",
+    "MedCortex/README.whatsapp.md",
+    "MedCortex/deploy/nginx/README.md",
+    "MedCortex/docker/dev-certs/README.md",
+    "MedCortex/docs/MVP.md",
+    "MedCortex/docs/Termos de uso.md",
+    "MedCortex/docs/adr/0001-postgres-supabase-retirement.md",
+    "MedCortex/docs/adr/0002-local-identity-access.md",
+    "MedCortex/docs/cliniccortex-documentacao-completa.md",
+    "MedCortex/docs/cortexos-event-driven-architecture.md",
+    "MedCortex/docs/langgraph-postgres-production-plan.md",
+    "MedCortex/docs/med-003-agenda-profissional-plano.md",
+    "MedCortex/docs/modulos-congelados.md",
+    "MedCortex/docs/supabase-retirement-inventory.md",
+    "MedCortex/ideas.md",
+    "MedCortex/infra/runbooks/incident-webhooks.md",
+    "MedCortex/infra/runbooks/nginx-edge-cicd-checklist.md",
+    "MedCortex/infra/runbooks/postgres-backup-restore.md",
+    "MedCortex/infra/runbooks/queues-and-redis.md",
+    "MedCortex/infra/runbooks/rollback.md",
+    "MedCortex/openspec/changes/langgraph-postgres-production-runtime/design.md",
+    "MedCortex/openspec/changes/langgraph-postgres-production-runtime/proposal.md",
+    "MedCortex/openspec/changes/langgraph-postgres-production-runtime/tasks.md",
+    "NAPSE_MANIFEST.md",
+    "Napse Agents/naf-sdk-web/.napse/context/architecture.md",
+    "Napse Agents/naf-sdk-web/.napse/context/context-summary-claude-memory-system.md",
+    "Napse Agents/naf-sdk-web/.napse/context/product.md",
+    "Napse Agents/naf-sdk-web/.napse/context/repository-map.md",
+    "Napse Agents/naf-sdk-web/.napse/decisions/0001-workflows-canvas-pattern-driven.md",
+    "Napse Agents/naf-sdk-web/.napse/decisions/0002-settings-control-plane-config.md",
+    "Napse Agents/naf-sdk-web/.napse/decisions/README.md",
+    "Napse Agents/naf-sdk-web/.napse/evals/README.md",
+    "Napse Agents/naf-sdk-web/.napse/memory/LEARNINGS.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/F0-agent-completion-rules.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/F0-backend-cli-mcp-ci-memory.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/F0-control-plane-chat-contracts.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/F0-control-plane-contracts-agenda.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/F0-control-plane-events-audit.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/F0-control-plane-workflows-readmodel.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/F0-frontend-control-plane.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/M0-bootstrap.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/M0.11-linear-reconcile.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/M0.12-state-sync.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/M0.13-harness-chavess-evals.md",
+    "Napse Agents/naf-sdk-web/.napse/missions/M0.14-dynamic-workflows.md",
+    "Napse Agents/naf-sdk-web/.napse/progress.md",
+    "Napse Agents/naf-sdk-web/.napse/tasks/NAPSE-30.md",
+    "Napse Agents/naf-sdk-web/.napse/tasks/NAPSE-35.md",
+    "Napse Agents/naf-sdk-web/.napse/tasks/README.md",
+    "Napse Agents/naf-sdk-web/AGENTS.md",
+    "Napse Agents/naf-sdk-web/CLAUDE.md",
+    "Napse Agents/naf-sdk-web/README.md",
+    "Napse Agents/naf-sdk-web/agents/knowledge-management/README.md",
+    "Napse Agents/naf-sdk-web/apps/api/README.md",
+    "Napse Agents/naf-sdk-web/apps/mcp/README.md",
+    "Napse Agents/naf-sdk-web/apps/web/AGENTS.md",
+    "Napse Agents/naf-sdk-web/apps/web/CLAUDE.md",
+    "Napse Agents/naf-sdk-web/apps/web/CONTEXT.md",
+    "Napse Agents/naf-sdk-web/apps/web/DESIGN.md",
+    "Napse Agents/naf-sdk-web/apps/web/README.md",
+    "Napse Agents/naf-sdk-web/apps/worker/README.md",
+    "Napse Agents/naf-sdk-web/docs/adr/ADR-0006-langgraph-coding-agent.md",
+    "Napse Agents/naf-sdk-web/docs/adr/ADR-0007-semantic-memory-four-stores.md",
+    "Napse Agents/naf-sdk-web/docs/adr/ADR-0008-agent-ownership-and-nomenclature.md",
+    "Napse Agents/naf-sdk-web/docs/adr/README.md",
+    "Napse Agents/naf-sdk-web/docs/architecture/README.md",
+    "Napse Agents/naf-sdk-web/docs/architecture/coding-agent-langgraph.md",
+    "Napse Agents/naf-sdk-web/docs/architecture/control-planes-report.md",
+    "Napse Agents/naf-sdk-web/docs/architecture/harness-chavess-audit.md",
+    "Napse Agents/naf-sdk-web/docs/architecture/naf-cli-control-plane.md",
+    "Napse Agents/naf-sdk-web/docs/architecture/naf-frontend-control-plane.md",
+    "Napse Agents/naf-sdk-web/docs/architecture/semantic-memory.md",
+    "Napse Agents/naf-sdk-web/docs/prompts/NAF_SDK_MASTER_PROMPT.md",
+    "Napse Agents/naf-sdk-web/docs/runbooks/README.md",
+    "Napse Agents/naf-sdk-web/docs/runbooks/run-coding-agent-local.md",
+    "Napse Agents/naf-sdk-web/infra/ci/README.md",
+    "Napse Agents/naf-sdk-web/infra/compose/README.md",
+    "Napse Agents/naf-sdk-web/infra/docker/README.md",
+    "Napse Agents/naf-sdk-web/infra/migrations/README.md",
+    "Napse Agents/naf-sdk-web/packages/cli/README.md",
+    "Napse Agents/naf-sdk-web/packages/connectors/README.md",
+    "Napse Agents/naf-sdk-web/packages/core/README.md",
+    "Napse Agents/naf-sdk-web/packages/napse-core/README.md",
+    "Napse Agents/naf-sdk-web/packages/shared/README.md",
+    "Napse Agents/naf-sdk-web/tests/contract/README.md",
+    "Napse Agents/naf-sdk-web/tests/e2e/README.md",
+    "Napse Agents/naf-sdk-web/tests/evals/README.md",
+    "Napse Agents/naf-sdk-web/tests/integration/README.md",
+    "Napse Agents/naf-sdk-web/tests/unit/README.md",
+    "Napse Agents/napse-knowledge-system/ARTICLE-CONTINUATION.md",
+    "Napse Agents/napse-knowledge-system/BUSINESS-REQUIREMENTS.md",
+    "Napse Agents/napse-knowledge-system/COMPANY-STRATEGY-REVIEW.md",
+    "Napse Agents/napse-knowledge-system/EXECUTIVE-SUMMARY.md",
+    "Napse Agents/napse-knowledge-system/GAP-ANALYSIS.md",
+    "Napse Agents/napse-knowledge-system/INVENTORY.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/01-tese-napse.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/02-glossario-canonico.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/03-taxonomia-entidades.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/04-taxonomia-eventos.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/05-modelo-memoria-naf.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/06-catalogo-agentes.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/07-scorecards-avaliacao.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/08-matriz-autonomia.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/09-matriz-riscos.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/10-arquitetura-governanca.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/11-criterios-extracao-cortexos.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/12-benchmark-medcortex.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/13-mapa-ativos-pipeline-promocao.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/14-operating-model.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/15-loops-operacionais.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/16-ofertas-e-posicionamento.md",
+    "Napse Agents/napse-knowledge-system/MISSING-PAGES/_TEMPLATE.md",
+    "Napse Agents/napse-knowledge-system/NAF-MEMORY-SYSTEM.md",
+    "Napse Agents/napse-knowledge-system/PATTERN-SYSTEM.md",
+    "Napse Lab/COPY-BANK.md",
+    "Napse Lab/LANDING-BRIEF.md",
+    "Napse Lab/OFFERS.md",
+    "Napse Lab/OPS-MAP.md",
+    "Napse Lab/POSITIONING.md",
+    "Napse Lab/README.md",
+    "Napse Lab/STRATEGY.md",
+    "Napse Lab/VALIDATION.md",
+    "_archive/cliniccortex_v1/reports/landing-research/relatorio-deep-research-landing.md",
+    "_archive/harness/chavess/.chavess/AGENTS.md",
+    "_archive/harness/chavess/.chavess/progress.md",
+    "_archive/harness/chavess/README.md",
+    "_archive/harness/chavess/docs/manual-instalacao-mcp-chavess.md",
+    "_archive/harness/chavess/docs/mcp-vps-bridge.md",
+    "_archive/harness/chavess/references/HARNESS.md",
+    "_archive/harness/chavess/references/SKILL.md",
+    "_archive/harness/chavess/references/agents-template.md",
+    "_archive/harness/chavess/references/audit-checklist.md",
+    "_archive/harness/chavess/references/integrations.md",
+    "_archive/harness/chavess/references/skill-chavess.md",
+    "_archive/harness/chavess/references/stacks.md",
+    "_archive/harness/chavess/references/templates.md",
+    "diagnostico-naf-sdk.md",
+    "fluxos-naf-sdk.md",
+    "medcortex-reaproveitamento-cliniccortex.md",
+    "naf-sdk/.napse/context/architecture.md",
+    "naf-sdk/.napse/context/context-summary-claude-memory-system.md",
+    "naf-sdk/.napse/context/product.md",
+    "naf-sdk/.napse/context/repository-map.md",
+    "naf-sdk/.napse/decisions/0001-workflows-canvas-pattern-driven.md",
+    "naf-sdk/.napse/decisions/0002-settings-control-plane-config.md",
+    "naf-sdk/.napse/decisions/README.md",
+    "naf-sdk/.napse/evals/README.md",
+    "naf-sdk/.napse/evals/agents/README.md",
+    "naf-sdk/.napse/memory/LEARNINGS.md",
+    "naf-sdk/.napse/missions/F0-agent-completion-rules.md",
+    "naf-sdk/.napse/missions/F0-backend-cli-mcp-ci-memory.md",
+    "naf-sdk/.napse/missions/F0-control-plane-chat-contracts.md",
+    "naf-sdk/.napse/missions/F0-control-plane-contracts-agenda.md",
+    "naf-sdk/.napse/missions/F0-control-plane-events-audit.md",
+    "naf-sdk/.napse/missions/F0-control-plane-workflows-readmodel.md",
+    "naf-sdk/.napse/missions/F0-frontend-control-plane.md",
+    "naf-sdk/.napse/missions/M0-bootstrap.md",
+    "naf-sdk/.napse/missions/M0.11-linear-reconcile.md",
+    "naf-sdk/.napse/missions/M0.12-state-sync.md",
+    "naf-sdk/.napse/missions/M0.13-harness-chavess-evals.md",
+    "naf-sdk/.napse/missions/M0.14-dynamic-workflows.md",
+    "naf-sdk/.napse/missions/handoffs/F2-claude-memory-system.md",
+    "naf-sdk/.napse/missions/handoffs/F3-codex-memory-deepening.md",
+    "naf-sdk/.napse/progress.md",
+    "naf-sdk/.napse/tasks/NAPSE-30.md",
+    "naf-sdk/.napse/tasks/NAPSE-35.md",
+    "naf-sdk/.napse/tasks/README.md",
+    "naf-sdk/AGENTS.md",
+    "naf-sdk/CLAUDE.md",
+    "naf-sdk/README.md",
+    "naf-sdk/agents/knowledge-management/README.md",
+    "naf-sdk/apps/api/README.md",
+    "naf-sdk/apps/mcp/README.md",
+    "naf-sdk/apps/web/AGENTS.md",
+    "naf-sdk/apps/web/CLAUDE.md",
+    "naf-sdk/apps/web/CONTEXT.md",
+    "naf-sdk/apps/web/DESIGN.md",
+    "naf-sdk/apps/web/README.md",
+    "naf-sdk/apps/worker/README.md",
+    "naf-sdk/docs/adr/ADR-0006-langgraph-coding-agent.md",
+    "naf-sdk/docs/adr/ADR-0007-semantic-memory-four-stores.md",
+    "naf-sdk/docs/adr/ADR-0008-agent-ownership-and-nomenclature.md",
+    "naf-sdk/docs/adr/README.md",
+    "naf-sdk/docs/architecture/README.md",
+    "naf-sdk/docs/architecture/coding-agent-langgraph.md",
+    "naf-sdk/docs/architecture/control-planes-report.md",
+    "naf-sdk/docs/architecture/harness-chavess-audit.md",
+    "naf-sdk/docs/architecture/naf-cli-control-plane.md",
+    "naf-sdk/docs/architecture/naf-frontend-control-plane.md",
+    "naf-sdk/docs/architecture/semantic-memory.md",
+    "naf-sdk/docs/prompts/NAF_SDK_MASTER_PROMPT.md",
+    "naf-sdk/docs/runbooks/README.md",
+    "naf-sdk/docs/runbooks/atlassian-cutover.md",
+    "naf-sdk/docs/runbooks/run-coding-agent-local.md",
+    "naf-sdk/infra/ci/README.md",
+    "naf-sdk/infra/compose/README.md",
+    "naf-sdk/infra/docker/README.md",
+    "naf-sdk/infra/migrations/README.md",
+    "naf-sdk/packages/cli/README.md",
+    "naf-sdk/packages/connectors/README.md",
+    "naf-sdk/packages/core/README.md",
+    "naf-sdk/packages/napse-core/README.md",
+    "naf-sdk/packages/shared/README.md",
+    "naf-sdk/tests/contract/README.md",
+    "naf-sdk/tests/e2e/README.md",
+    "naf-sdk/tests/evals/README.md",
+    "naf-sdk/tests/integration/README.md",
+    "naf-sdk/tests/unit/README.md",
+    "relatorio-alteracoes.md",
+    "roadmap-60-dias.md"
+  ],
+  "repositorios": [
+    {
+      "nome": "ClinicCortex",
+      "caminho": "ClinicCortex",
+      "tipo": "repositorio_git",
+      "branch_atual": "homolog",
+      "commit_atual": "10cfecf",
+      "status_git": "com_alteracoes_locais",
+      "resumo_alteracoes": {
+        "total": 107,
+        "modificados": 45,
+        "deletados": 35,
+        "nao_rastreados": 27
+      },
+      "observacao": "Alterações locais pré-existentes foram somente observadas; nenhuma foi modificada pela auditoria."
+    },
+    {
+      "nome": "chavess",
+      "caminho": "_archive/harness/chavess",
+      "tipo": "repositorio_git_aninhado_arquivado",
+      "branch_atual": "main",
+      "commit_atual": "955bd03",
+      "status_git": "limpo",
+      "resumo_alteracoes": {
+        "total": 0,
+        "modificados": 0,
+        "deletados": 0,
+        "nao_rastreados": 0
+      },
+      "observacao": "Repositório limpo localizado dentro do arquivo histórico; não é uma raiz operacional ativa."
+    }
+  ],
+  "worktrees": [
+    {
+      "caminho": "Napse Agents/naf-sdk-web",
+      "marcador_git": "Napse Agents/naf-sdk-web/.git",
+      "destino_declarado": "C:/Users/Usuário/Desktop/naf sdk/.git/worktrees/naf-sdk-web",
+      "destino_existe": false,
+      "status": "referencia_quebrada",
+      "observacao": "A pasta contém conteúdo, mas comandos Git falham porque o destino externo do worktree não existe neste ambiente."
+    }
+  ],
+  "ativos": [
+    {
+      "id": "ativo-naf-sdk",
+      "nome": "naf-sdk",
+      "caminho": "naf-sdk",
+      "tipo": "framework_central",
+      "status": "ativo",
+      "prioridade": "p0",
+      "origem": "napse.registry.json",
+      "projeto_relacionado": "projeto-naf-sdk",
+      "evidencias": [
+        "naf-sdk/README.md",
+        "naf-sdk/pyproject.toml",
+        "diagnostico-naf-sdk.md",
+        "fluxos-naf-sdk.md",
+        ".napse/decisions/0003-fonte-canonica-naf-sdk-inventory-agent.md"
+      ],
+      "riscos": [],
+      "duvidas": [
+        "A cópia local não possui metadados Git próprios; a estratégia de versionamento continua pendente."
+      ],
+      "criado_em": "2026-07-06T20:12:23.056766+00:00",
+      "atualizado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "ativo-napse-agents",
+      "nome": "Napse Agents",
+      "caminho": "Napse Agents",
+      "tipo": "agentes_internos",
+      "status": "congelado",
+      "prioridade": "p0",
+      "origem": "napse.registry.json",
+      "projeto_relacionado": "projeto-napse-agents",
+      "evidencias": [
+        "Napse Agents/naf-sdk-web/.git",
+        "Napse Agents/naf-sdk-web/pyproject.toml",
+        "Napse Agents/napse-knowledge-system/INVENTORY.md",
+        ".napse/decisions/0003-fonte-canonica-naf-sdk-inventory-agent.md"
+      ],
+      "riscos": [],
+      "duvidas": [
+        "Definir em decisão futura se naf-sdk-web será recuperado, arquivado ou removido após preservação de divergências relevantes."
+      ],
+      "criado_em": "2026-07-06T20:12:23.056766+00:00",
+      "atualizado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "ativo-medcortex",
+      "nome": "MedCortex",
+      "caminho": "MedCortex",
+      "tipo": "produto_vertical",
+      "status": "precisa_de_auditoria",
+      "prioridade": "p1",
+      "origem": "napse.registry.json",
+      "projeto_relacionado": "projeto-medcortex",
+      "evidencias": [
+        "MedCortex/README.md",
+        "MedCortex/package.json",
+        "MedCortex/packages/cortexos-contracts/package.json",
+        "medcortex-reaproveitamento-cliniccortex.md"
+      ],
+      "riscos": [],
+      "duvidas": [
+        "A cópia local não possui metadados Git próprios; não foi possível confirmar histórico e branch.",
+        "Confirmar quais módulos herdados continuam válidos e quais permanecem congelados."
+      ],
+      "criado_em": "2026-07-06T20:12:23.056766+00:00",
+      "atualizado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "ativo-cliniccortex",
+      "nome": "ClinicCortex",
+      "caminho": "ClinicCortex",
+      "tipo": "ativo_legado_ou_fonte",
+      "status": "candidato_a_reaproveitamento",
+      "prioridade": "p2",
+      "origem": "napse.registry.json",
+      "projeto_relacionado": "projeto-cliniccortex",
+      "evidencias": [
+        "ClinicCortex/.git",
+        "ClinicCortex/package.json",
+        "ClinicCortex/docs/MVP.md",
+        "ClinicCortex/docs/adr/0001-postgres-supabase-retirement.md"
+      ],
+      "riscos": [],
+      "duvidas": [
+        "Definir o responsável e o destino das 107 alterações locais observadas na branch homolog.",
+        "Confirmar a linha de base exata utilizada no fork do MedCortex."
+      ],
+      "criado_em": "2026-07-06T20:12:23.056766+00:00",
+      "atualizado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "ativo-cortexos",
+      "nome": "CortexOS",
+      "caminho": "CortexOS",
+      "tipo": "experimento_arquivado",
+      "status": "arquivado",
+      "prioridade": "p2",
+      "origem": "napse.registry.json",
+      "projeto_relacionado": "projeto-cortexos",
+      "evidencias": [
+        "CortexOS/ARQUIVADO.md",
+        "CortexOS/README.md",
+        "CortexOS/langgraph-api/package.json"
+      ],
+      "riscos": [],
+      "duvidas": [
+        "Confirmar se a pasta deve permanecer na raiz ou ser movida para o arquivo histórico em decisão futura."
+      ],
+      "criado_em": "2026-07-06T20:12:23.056766+00:00",
+      "atualizado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "ativo-napse-lab",
+      "nome": "Napse Lab",
+      "caminho": "Napse Lab",
+      "tipo": "area_de_experimentacao",
+      "status": "congelado",
+      "prioridade": "p3",
+      "origem": "napse.registry.json",
+      "projeto_relacionado": "projeto-napse-lab",
+      "evidencias": [
+        "Napse Lab/README.md",
+        "Napse Lab/STRATEGY.md",
+        "Napse Lab/OPS-MAP.md"
+      ],
+      "riscos": [],
+      "duvidas": [
+        "Definir responsável, política de retenção e critério para promover experimentos a ativos oficiais."
+      ],
+      "criado_em": "2026-07-06T20:12:23.056766+00:00",
+      "atualizado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "ativo-archive",
+      "nome": "_archive",
+      "caminho": "_archive",
+      "tipo": "arquivo_historico",
+      "status": "arquivado",
+      "prioridade": "p3",
+      "origem": "napse.registry.json",
+      "projeto_relacionado": "projeto-archive",
+      "evidencias": [
+        "_archive/cliniccortex_v1/package.json",
+        "_archive/harness/chavess/.git",
+        "_archive/harness/chavess/README.md"
+      ],
+      "riscos": [],
+      "duvidas": [
+        "Definir política de retenção e quais dependências ou artefatos gerados podem ser descartados após aprovação humana."
+      ],
+      "criado_em": "2026-07-06T20:12:23.056766+00:00",
+      "atualizado_em": "2026-07-06T20:12:23.056766+00:00"
+    }
+  ],
+  "achados": [
+    {
+      "id": "achado-raiz-sem-git",
+      "titulo": "Raiz operacional sem Git",
+      "descricao": "A raiz operacional não possui metadados Git válidos.",
+      "tipo": "versionamento",
+      "severidade": "alto",
+      "ativo_relacionado": null,
+      "evidencias": [
+        ".napse/registry/mapa-repositorios.json"
+      ],
+      "impacto": "Decisões e artefatos operacionais não têm histórico nativo no nível agregador.",
+      "recomendacoes": [
+        "recomendacao-raiz-sem-git"
+      ],
+      "status": "aberto",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "achado-worktree-quebrado",
+      "titulo": "Worktree quebrado em Napse Agents",
+      "descricao": "O marcador Git aponta para um destino externo declarado como inexistente no mapa do Dia 2.",
+      "tipo": "topologia_git",
+      "severidade": "alto",
+      "ativo_relacionado": "ativo-napse-agents",
+      "evidencias": [
+        "Napse Agents/naf-sdk-web/.git",
+        ".napse/registry/mapa-repositorios.json"
+      ],
+      "impacto": "A pasta não pode ser tratada como fonte versionada confiável.",
+      "recomendacoes": [
+        "recomendacao-worktree-quebrado"
+      ],
+      "status": "aberto",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "achado-duplicacao-naf-sdk",
+      "titulo": "Duplicação divergente do NAF-SDK",
+      "descricao": "O mapa do Dia 2 registra 302 caminhos comuns, 215 idênticos e 87 divergentes.",
+      "tipo": "duplicacao",
+      "severidade": "alto",
+      "ativo_relacionado": "ativo-naf-sdk",
+      "evidencias": [
+        ".napse/registry/mapa-repositorios.json"
+      ],
+      "impacto": "Mudanças podem ser aplicadas na cópia errada ou perder divergências relevantes.",
+      "recomendacoes": [
+        "recomendacao-duplicacao-naf-sdk"
+      ],
+      "status": "aberto",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "achado-arquivos-sensiveis",
+      "titulo": "Arquivos potencialmente sensíveis não auditados",
+      "descricao": "Foram detectados 13 arquivos sensíveis apenas pelo nome.",
+      "tipo": "seguranca",
+      "severidade": "alto",
+      "ativo_relacionado": null,
+      "evidencias": [
+        "ClinicCortex/.env.homolog",
+        "ClinicCortex/.env.local",
+        "ClinicCortex/.env.production",
+        "ClinicCortex/infra/runbooks/secrets-rotation.md",
+        "ClinicCortex/src/lib/whatsappEmbeddedSignup.ts",
+        "CortexOS/.env",
+        "MedCortex/.env.homolog",
+        "MedCortex/.env.local",
+        "MedCortex/.env.production",
+        "MedCortex/infra/runbooks/secrets-rotation.md",
+        "Napse Agents/naf-sdk-web/.mcp.json",
+        "naf-sdk/.env",
+        "naf-sdk/.mcp.json"
+      ],
+      "impacto": "Credenciais podem ser expostas por versionamento, cópia ou compartilhamento acidental.",
+      "recomendacoes": [
+        "recomendacao-arquivos-sensiveis"
+      ],
+      "status": "aberto",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "achado-dependencias-e-artefatos",
+      "titulo": "Dependências e artefatos compilados dentro dos ativos",
+      "descricao": "A raiz contém dependências instaladas, caches e saídas de compilação misturadas às fontes.",
+      "tipo": "higiene_workspace",
+      "severidade": "medio",
+      "ativo_relacionado": null,
+      "evidencias": [
+        "ClinicCortex/node_modules",
+        "CortexOS/langgraph-api/node_modules",
+        "MedCortex/node_modules",
+        "MedCortex/packages/cortexos-contracts/node_modules",
+        "Napse Agents/naf-sdk-web/.venv",
+        "_archive/harness/chavess/cli/node_modules",
+        "_archive/harness/chavess/node_modules",
+        "_archive/harness/chavess/server/node_modules",
+        "_archive/harness/chavess/ui/node_modules",
+        "ClinicCortex/cortexos-api/dist",
+        "ClinicCortex/dist",
+        "CortexOS/langgraph-api/dist",
+        "MedCortex/apps/medcortex-api/dist",
+        "MedCortex/packages/cortexos-contracts/dist",
+        "_archive/harness/chavess/ui/dist",
+        "naf-sdk/apps/web/.next"
+      ],
+      "impacto": "Inventários ficam maiores e a origem de arquivos pode ser confundida com resultados reproduzíveis.",
+      "recomendacoes": [
+        "recomendacao-dependencias-e-artefatos"
+      ],
+      "status": "aberto",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "achado-colisao-cortexos",
+      "titulo": "Colisão semântica entre CortexOS físico e conceitual",
+      "descricao": "A pasta CortexOS é um experimento arquivado, enquanto o nome também identifica uma camada arquitetural futura.",
+      "tipo": "nomenclatura",
+      "severidade": "medio",
+      "ativo_relacionado": "ativo-cortexos",
+      "evidencias": [
+        "CortexOS/ARQUIVADO.md",
+        "NAPSE_MANIFEST.md"
+      ],
+      "impacto": "Novas implementações podem usar a pasta arquivada por engano.",
+      "recomendacoes": [
+        "recomendacao-colisao-cortexos"
+      ],
+      "status": "aberto",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "achado-cliniccortex-alterado",
+      "titulo": "ClinicCortex possui alterações locais relevantes",
+      "descricao": "O mapa operacional registra 107 alterações locais na branch homolog.",
+      "tipo": "integridade_git",
+      "severidade": "alto",
+      "ativo_relacionado": "ativo-cliniccortex",
+      "evidencias": [
+        ".napse/registry/mapa-repositorios.json"
+      ],
+      "impacto": "O ativo congelado pode perder trabalho ou contaminar o fork sem estratégia de preservação.",
+      "recomendacoes": [
+        "recomendacao-cliniccortex-alterado"
+      ],
+      "status": "aberto",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "achado-medcortex-sem-git",
+      "titulo": "MedCortex sem metadados Git locais",
+      "descricao": "A pasta declara origem por fork, mas esta cópia não contém metadados Git.",
+      "tipo": "proveniencia",
+      "severidade": "alto",
+      "ativo_relacionado": "ativo-medcortex",
+      "evidencias": [
+        "MedCortex/README.md",
+        ".napse/registry/mapa-repositorios.json"
+      ],
+      "impacto": "Não é possível provar branch, commit ou histórico desta cópia.",
+      "recomendacoes": [
+        "recomendacao-medcortex-sem-git"
+      ],
+      "status": "aberto",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    }
+  ],
+  "recomendacoes": [
+    {
+      "id": "recomendacao-raiz-sem-git",
+      "titulo": "Definir estratégia de versionamento da operação",
+      "descricao": "Escolher entre versionar a raiz ou criar napse-ops antes de ampliar agentes.",
+      "achados_relacionados": [
+        "achado-raiz-sem-git"
+      ],
+      "impacto": "Decisões e artefatos operacionais não têm histórico nativo no nível agregador.",
+      "esforco": "medio",
+      "risco": "alto",
+      "prioridade": "p0",
+      "status": "proposta",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "recomendacao-worktree-quebrado",
+      "titulo": "Preservar e decidir o destino do worktree",
+      "descricao": "Manter congelado até comparar divergências e decidir recuperação ou arquivamento.",
+      "achados_relacionados": [
+        "achado-worktree-quebrado"
+      ],
+      "impacto": "A pasta não pode ser tratada como fonte versionada confiável.",
+      "esforco": "baixo",
+      "risco": "medio",
+      "prioridade": "p1",
+      "status": "proposta",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "recomendacao-duplicacao-naf-sdk",
+      "titulo": "Consolidar a fonte técnica canônica",
+      "descricao": "Usar naf-sdk para mudanças novas e revisar divergências antes de descartar a cópia congelada.",
+      "achados_relacionados": [
+        "achado-duplicacao-naf-sdk"
+      ],
+      "impacto": "Mudanças podem ser aplicadas na cópia errada ou perder divergências relevantes.",
+      "esforco": "medio",
+      "risco": "alto",
+      "prioridade": "p0",
+      "status": "proposta",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "recomendacao-arquivos-sensiveis",
+      "titulo": "Executar auditoria segura de segredos",
+      "descricao": "Revisar os arquivos fora dos relatórios e rotacionar credenciais confirmadas.",
+      "achados_relacionados": [
+        "achado-arquivos-sensiveis"
+      ],
+      "impacto": "Credenciais podem ser expostas por versionamento, cópia ou compartilhamento acidental.",
+      "esforco": "medio",
+      "risco": "alto",
+      "prioridade": "p0",
+      "status": "proposta",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "recomendacao-dependencias-e-artefatos",
+      "titulo": "Definir política de artefatos reproduzíveis",
+      "descricao": "Documentar o que pode ser regenerado e remover somente após decisão humana e versionamento seguro.",
+      "achados_relacionados": [
+        "achado-dependencias-e-artefatos"
+      ],
+      "impacto": "Inventários ficam maiores e a origem de arquivos pode ser confundida com resultados reproduzíveis.",
+      "esforco": "medio",
+      "risco": "medio",
+      "prioridade": "p2",
+      "status": "proposta",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "recomendacao-colisao-cortexos",
+      "titulo": "Manter distinção explícita do CortexOS",
+      "descricao": "Não desenvolver na pasta arquivada e decidir seu destino em momento versionado.",
+      "achados_relacionados": [
+        "achado-colisao-cortexos"
+      ],
+      "impacto": "Novas implementações podem usar a pasta arquivada por engano.",
+      "esforco": "baixo",
+      "risco": "medio",
+      "prioridade": "p2",
+      "status": "proposta",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "recomendacao-cliniccortex-alterado",
+      "titulo": "Atribuir responsável ao estado do ClinicCortex",
+      "descricao": "Revisar, preservar e decidir o destino das alterações antes de qualquer retomada.",
+      "achados_relacionados": [
+        "achado-cliniccortex-alterado"
+      ],
+      "impacto": "O ativo congelado pode perder trabalho ou contaminar o fork sem estratégia de preservação.",
+      "esforco": "alto",
+      "risco": "alto",
+      "prioridade": "p1",
+      "status": "proposta",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    },
+    {
+      "id": "recomendacao-medcortex-sem-git",
+      "titulo": "Restabelecer proveniência versionada do MedCortex",
+      "descricao": "Confirmar a origem antes de retomar o produto ou integrar mudanças herdadas.",
+      "achados_relacionados": [
+        "achado-medcortex-sem-git"
+      ],
+      "impacto": "Não é possível provar branch, commit ou histórico desta cópia.",
+      "esforco": "medio",
+      "risco": "alto",
+      "prioridade": "p1",
+      "status": "proposta",
+      "criado_em": "2026-07-06T20:12:23.056766+00:00"
+    }
+  ],
+  "arquivos_sensiveis_detectados": [
+    {
+      "caminho": "ClinicCortex/.env.homolog",
+      "tipo_provavel": "configuracao_de_ambiente",
+      "severidade": "alto",
+      "recomendacao": "Auditar em fluxo seguro e rotacionar qualquer credencial confirmada."
+    },
+    {
+      "caminho": "ClinicCortex/.env.local",
+      "tipo_provavel": "configuracao_de_ambiente",
+      "severidade": "alto",
+      "recomendacao": "Auditar em fluxo seguro e rotacionar qualquer credencial confirmada."
+    },
+    {
+      "caminho": "ClinicCortex/.env.production",
+      "tipo_provavel": "configuracao_de_ambiente",
+      "severidade": "alto",
+      "recomendacao": "Auditar em fluxo seguro e rotacionar qualquer credencial confirmada."
+    },
+    {
+      "caminho": "ClinicCortex/infra/env-contracts/app.env.example",
+      "tipo_provavel": "exemplo_de_configuracao",
+      "severidade": "baixo",
+      "recomendacao": "Confirmar que contém apenas placeholders antes de versionar."
+    },
+    {
+      "caminho": "ClinicCortex/infra/env-contracts/cortexos-api.env.example",
+      "tipo_provavel": "exemplo_de_configuracao",
+      "severidade": "baixo",
+      "recomendacao": "Confirmar que contém apenas placeholders antes de versionar."
+    },
+    {
+      "caminho": "ClinicCortex/infra/env-contracts/vps-stack.env.example",
+      "tipo_provavel": "exemplo_de_configuracao",
+      "severidade": "baixo",
+      "recomendacao": "Confirmar que contém apenas placeholders antes de versionar."
+    },
+    {
+      "caminho": "ClinicCortex/infra/env-contracts/worker.env.example",
+      "tipo_provavel": "exemplo_de_configuracao",
+      "severidade": "baixo",
+      "recomendacao": "Confirmar que contém apenas placeholders antes de versionar."
+    },
+    {
+      "caminho": "ClinicCortex/infra/runbooks/secrets-rotation.md",
+      "tipo_provavel": "segredo_ou_token_potencial",
+      "severidade": "alto",
+      "recomendacao": "Auditar o arquivo em ambiente seguro sem copiar seu conteúdo para relatórios."
+    },
+    {
+      "caminho": "ClinicCortex/src/lib/whatsappEmbeddedSignup.ts",
+      "tipo_provavel": "chave_ou_certificado_potencial",
+      "severidade": "alto",
+      "recomendacao": "Tratar como credencial até revisão segura confirmar o contrário."
+    },
+    {
+      "caminho": "CortexOS/.env",
+      "tipo_provavel": "configuracao_de_ambiente",
+      "severidade": "alto",
+      "recomendacao": "Auditar em fluxo seguro e rotacionar qualquer credencial confirmada."
+    },
+    {
+      "caminho": "MedCortex/.env.homolog",
+      "tipo_provavel": "configuracao_de_ambiente",
+      "severidade": "alto",
+      "recomendacao": "Auditar em fluxo seguro e rotacionar qualquer credencial confirmada."
+    },
+    {
+      "caminho": "MedCortex/.env.local",
+      "tipo_provavel": "configuracao_de_ambiente",
+      "severidade": "alto",
+      "recomendacao": "Auditar em fluxo seguro e rotacionar qualquer credencial confirmada."
+    },
+    {
+      "caminho": "MedCortex/.env.production",
+      "tipo_provavel": "configuracao_de_ambiente",
+      "severidade": "alto",
+      "recomendacao": "Auditar em fluxo seguro e rotacionar qualquer credencial confirmada."
+    },
+    {
+      "caminho": "MedCortex/infra/env-contracts/app.env.example",
+      "tipo_provavel": "exemplo_de_configuracao",
+      "severidade": "baixo",
+      "recomendacao": "Confirmar que contém apenas placeholders antes de versionar."
+    },
+    {
+      "caminho": "MedCortex/infra/env-contracts/cortexos-api.env.example",
+      "tipo_provavel": "exemplo_de_configuracao",
+      "severidade": "baixo",
+      "recomendacao": "Confirmar que contém apenas placeholders antes de versionar."
+    },
+    {
+      "caminho": "MedCortex/infra/env-contracts/vps-stack.env.example",
+      "tipo_provavel": "exemplo_de_configuracao",
+      "severidade": "baixo",
+      "recomendacao": "Confirmar que contém apenas placeholders antes de versionar."
+    },
+    {
+      "caminho": "MedCortex/infra/env-contracts/worker.env.example",
+      "tipo_provavel": "exemplo_de_configuracao",
+      "severidade": "baixo",
+      "recomendacao": "Confirmar que contém apenas placeholders antes de versionar."
+    },
+    {
+      "caminho": "MedCortex/infra/runbooks/secrets-rotation.md",
+      "tipo_provavel": "segredo_ou_token_potencial",
+      "severidade": "alto",
+      "recomendacao": "Auditar o arquivo em ambiente seguro sem copiar seu conteúdo para relatórios."
+    },
+    {
+      "caminho": "Napse Agents/naf-sdk-web/.mcp.json",
+      "tipo_provavel": "configuracao_de_ferramenta_externa",
+      "severidade": "medio",
+      "recomendacao": "Revisar endpoints e referências sensíveis sem publicar valores."
+    },
+    {
+      "caminho": "naf-sdk/.env",
+      "tipo_provavel": "configuracao_de_ambiente",
+      "severidade": "alto",
+      "recomendacao": "Auditar em fluxo seguro e rotacionar qualquer credencial confirmada."
+    },
+    {
+      "caminho": "naf-sdk/.mcp.json",
+      "tipo_provavel": "configuracao_de_ferramenta_externa",
+      "severidade": "medio",
+      "recomendacao": "Revisar endpoints e referências sensíveis sem publicar valores."
+    },
+    {
+      "caminho": "naf-sdk/infra/compose/.env.example",
+      "tipo_provavel": "exemplo_de_configuracao",
+      "severidade": "baixo",
+      "recomendacao": "Confirmar que contém apenas placeholders antes de versionar."
+    },
+    {
+      "caminho": "naf-sdk/infra/deploy/hostinger.env.example",
+      "tipo_provavel": "exemplo_de_configuracao",
+      "severidade": "baixo",
+      "recomendacao": "Confirmar que contém apenas placeholders antes de versionar."
+    }
+  ],
+  "dependencias_instaladas": [
+    "ClinicCortex/node_modules",
+    "CortexOS/langgraph-api/node_modules",
+    "MedCortex/node_modules",
+    "MedCortex/packages/cortexos-contracts/node_modules",
+    "Napse Agents/naf-sdk-web/.venv",
+    "_archive/harness/chavess/cli/node_modules",
+    "_archive/harness/chavess/node_modules",
+    "_archive/harness/chavess/server/node_modules",
+    "_archive/harness/chavess/ui/node_modules"
+  ],
+  "artefatos_compilados": [
+    "ClinicCortex/cortexos-api/dist",
+    "ClinicCortex/dist",
+    "CortexOS/langgraph-api/dist",
+    "MedCortex/apps/medcortex-api/dist",
+    "MedCortex/packages/cortexos-contracts/dist",
+    "_archive/harness/chavess/ui/dist",
+    "naf-sdk/apps/web/.next"
+  ],
+  "duplicacoes_suspeitas": [
+    {
+      "ativos": [
+        "naf-sdk",
+        "Napse Agents/naf-sdk-web"
+      ],
+      "classificacao": "duplicacao_com_divergencia",
+      "confianca": "alta",
+      "evidencias": {
+        "arquivos_naf_sdk": 312,
+        "arquivos_naf_sdk_web": 304,
+        "caminhos_comuns": 302,
+        "conteudo_identico": 215,
+        "conteudo_diferente": 87,
+        "exclusivos_naf_sdk": 10,
+        "exclusivos_naf_sdk_web": 2
+      }
+    },
+    {
+      "ativos": [
+        "ClinicCortex",
+        "MedCortex"
+      ],
+      "classificacao": "fork_documentado_com_divergencia",
+      "confianca": "alta",
+      "evidencias": {
+        "caminhos_comuns": 92,
+        "conteudo_identico": 79,
+        "conteudo_diferente": 13,
+        "package_json_identico": false,
+        "lockfile_identico": false
+      }
+    },
+    {
+      "ativos": [
+        "CortexOS conceitual",
+        "CortexOS"
+      ],
+      "classificacao": "colisao_semantica_de_nome",
+      "confianca": "alta",
+      "evidencias": [
+        "CortexOS/ARQUIVADO.md",
+        "NAPSE_MANIFEST.md"
+      ]
+    }
+  ],
+  "duvidas": [
+    "A cópia local não possui metadados Git próprios; a estratégia de versionamento continua pendente.",
+    "A cópia local não possui metadados Git próprios; não foi possível confirmar histórico e branch.",
+    "Confirmar a linha de base exata utilizada no fork do MedCortex.",
+    "Confirmar quais módulos herdados continuam válidos e quais permanecem congelados.",
+    "Confirmar se a pasta deve permanecer na raiz ou ser movida para o arquivo histórico em decisão futura.",
+    "Definir em decisão futura se naf-sdk-web será recuperado, arquivado ou removido após preservação de divergências relevantes.",
+    "Definir o responsável e o destino das 107 alterações locais observadas na branch homolog.",
+    "Definir política de retenção e quais dependências ou artefatos gerados podem ser descartados após aprovação humana.",
+    "Definir responsável, política de retenção e critério para promover experimentos a ativos oficiais."
+  ],
+  "limitacoes": [
+    "Validação interna cobre campos obrigatórios, propriedades adicionais, tipos básicos e enums; formatos JSON Schema exigem validação externa."
+  ],
+  "artefatos": [
+    ".napse/outputs/inventory-agent-v0.md",
+    ".napse/outputs/inventory-agent-v0.json",
+    ".napse/runs/inventory-agent-dia-03.json",
+    ".napse/events/inventory-agent-dia-03.jsonl",
+    ".napse/audits/day-03-inventory-agent-report.md"
+  ]
+}

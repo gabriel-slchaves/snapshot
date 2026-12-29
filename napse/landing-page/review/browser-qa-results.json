@@ -1,0 +1,3179 @@
+{
+  "baseURL": "http://127.0.0.1:4174",
+  "routes": [
+    {
+      "route": "/",
+      "viewport": 1440,
+      "title": "Engenharia de IA para capacidades operacionais | Napse",
+      "heading": "Engenharia de IA para transformar processos em capacidades operacionais.",
+      "width": 1440,
+      "innerWidth": 1440,
+      "clientWidth": 1440,
+      "bodyWidth": 1440,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "hero-grid wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap architecture-teaser-inner",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap method-preview-inner",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap faq-layout",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "SECTION",
+          "className": "home-hero",
+          "scrollWidth": 1570,
+          "clientWidth": 1440
+        },
+        {
+          "tag": "DIV",
+          "className": "hero-grid wrap",
+          "scrollWidth": 1268,
+          "clientWidth": 1240
+        },
+        {
+          "tag": "A",
+          "className": "scroll-cue",
+          "scrollWidth": 143,
+          "clientWidth": 141
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 175,
+          "clientWidth": 172
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 155,
+          "clientWidth": 151
+        }
+      ],
+      "height": 7160,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/waves.webp",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/hero-character.webp",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/",
+      "viewport": 1280,
+      "title": "Engenharia de IA para capacidades operacionais | Napse",
+      "heading": "Engenharia de IA para transformar processos em capacidades operacionais.",
+      "width": 1280,
+      "innerWidth": 1280,
+      "clientWidth": 1280,
+      "bodyWidth": 1280,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "hero-grid wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap architecture-teaser-inner",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap method-preview-inner",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap faq-layout",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "SECTION",
+          "className": "home-hero",
+          "scrollWidth": 1395,
+          "clientWidth": 1280
+        },
+        {
+          "tag": "DIV",
+          "className": "hero-grid wrap",
+          "scrollWidth": 1149,
+          "clientWidth": 1121
+        },
+        {
+          "tag": "A",
+          "className": "scroll-cue",
+          "scrollWidth": 143,
+          "clientWidth": 141
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 175,
+          "clientWidth": 172
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 155,
+          "clientWidth": 151
+        }
+      ],
+      "height": 6885,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/waves.webp",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/hero-character.webp",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/",
+      "viewport": 768,
+      "title": "Engenharia de IA para capacidades operacionais | Napse",
+      "heading": "Engenharia de IA para transformar processos em capacidades operacionais.",
+      "width": 768,
+      "innerWidth": 768,
+      "clientWidth": 768,
+      "bodyWidth": 768,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "hero-grid wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap architecture-teaser-inner",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap method-preview-inner",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap faq-layout",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "SECTION",
+          "className": "home-hero",
+          "scrollWidth": 837,
+          "clientWidth": 768
+        },
+        {
+          "tag": "A",
+          "className": "scroll-cue",
+          "scrollWidth": 143,
+          "clientWidth": 141
+        },
+        {
+          "tag": "DIV",
+          "className": "capability-side-note",
+          "scrollWidth": 173,
+          "clientWidth": 170
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 173,
+          "clientWidth": 170
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 155,
+          "clientWidth": 151
+        }
+      ],
+      "height": 6330,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/waves.webp",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/hero-character.webp",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/",
+      "viewport": 390,
+      "title": "Engenharia de IA para capacidades operacionais | Napse",
+      "heading": "Engenharia de IA para transformar processos em capacidades operacionais.",
+      "width": 390,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "bodyWidth": 390,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "hero-grid wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap architecture-teaser-inner",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap method-preview-inner",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap faq-layout",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "SECTION",
+          "className": "home-hero",
+          "scrollWidth": 577,
+          "clientWidth": 390
+        },
+        {
+          "tag": "A",
+          "className": "scroll-cue",
+          "scrollWidth": 143,
+          "clientWidth": 141
+        },
+        {
+          "tag": "DIV",
+          "className": "wrap",
+          "scrollWidth": 352,
+          "clientWidth": 348
+        },
+        {
+          "tag": "DIV",
+          "className": "capability-editorial",
+          "scrollWidth": 352,
+          "clientWidth": 348
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 151,
+          "clientWidth": 147
+        },
+        {
+          "tag": "DIV",
+          "className": "capability-rows",
+          "scrollWidth": 352,
+          "clientWidth": 348
+        },
+        {
+          "tag": "A",
+          "className": "capability-row",
+          "scrollWidth": 352,
+          "clientWidth": 348
+        },
+        {
+          "tag": "A",
+          "className": "capability-row",
+          "scrollWidth": 352,
+          "clientWidth": 348
+        },
+        {
+          "tag": "A",
+          "className": "capability-row",
+          "scrollWidth": 352,
+          "clientWidth": 348
+        },
+        {
+          "tag": "A",
+          "className": "capability-row",
+          "scrollWidth": 352,
+          "clientWidth": 348
+        }
+      ],
+      "height": 7804,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/waves.webp",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/hero-character.webp",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/",
+      "viewport": 360,
+      "title": "Engenharia de IA para capacidades operacionais | Napse",
+      "heading": "Engenharia de IA para transformar processos em capacidades operacionais.",
+      "width": 360,
+      "innerWidth": 360,
+      "clientWidth": 360,
+      "bodyWidth": 360,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "hero-grid wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap architecture-teaser-inner",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap method-preview-inner",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap faq-layout",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "SECTION",
+          "className": "home-hero",
+          "scrollWidth": 533,
+          "clientWidth": 360
+        },
+        {
+          "tag": "A",
+          "className": "scroll-cue",
+          "scrollWidth": 143,
+          "clientWidth": 141
+        },
+        {
+          "tag": "DIV",
+          "className": "wrap",
+          "scrollWidth": 322,
+          "clientWidth": 318
+        },
+        {
+          "tag": "DIV",
+          "className": "capability-editorial",
+          "scrollWidth": 322,
+          "clientWidth": 318
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 151,
+          "clientWidth": 147
+        },
+        {
+          "tag": "DIV",
+          "className": "capability-rows",
+          "scrollWidth": 322,
+          "clientWidth": 318
+        },
+        {
+          "tag": "A",
+          "className": "capability-row",
+          "scrollWidth": 322,
+          "clientWidth": 318
+        },
+        {
+          "tag": "A",
+          "className": "capability-row",
+          "scrollWidth": 322,
+          "clientWidth": 318
+        },
+        {
+          "tag": "A",
+          "className": "capability-row",
+          "scrollWidth": 322,
+          "clientWidth": 318
+        },
+        {
+          "tag": "A",
+          "className": "capability-row",
+          "scrollWidth": 322,
+          "clientWidth": 318
+        }
+      ],
+      "height": 7890,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/waves.webp",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/hero-character.webp",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/capacidades",
+      "viewport": 1440,
+      "title": "Capacidades de engenharia | Napse",
+      "heading": "Tecnologia moldada pelo trabalho que precisa acontecer.",
+      "width": 1440,
+      "innerWidth": 1440,
+      "clientWidth": 1440,
+      "bodyWidth": 1440,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap capability-principle-inner",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        }
+      ],
+      "height": 2919,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/capacidades",
+      "viewport": 1280,
+      "title": "Capacidades de engenharia | Napse",
+      "heading": "Tecnologia moldada pelo trabalho que precisa acontecer.",
+      "width": 1280,
+      "innerWidth": 1280,
+      "clientWidth": 1280,
+      "bodyWidth": 1280,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap capability-principle-inner",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        }
+      ],
+      "height": 2903,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/capacidades",
+      "viewport": 768,
+      "title": "Capacidades de engenharia | Napse",
+      "heading": "Tecnologia moldada pelo trabalho que precisa acontecer.",
+      "width": 768,
+      "innerWidth": 768,
+      "clientWidth": 768,
+      "bodyWidth": 768,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap capability-principle-inner",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        }
+      ],
+      "height": 2822,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/capacidades",
+      "viewport": 390,
+      "title": "Capacidades de engenharia | Napse",
+      "heading": "Tecnologia moldada pelo trabalho que precisa acontecer.",
+      "width": 390,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "bodyWidth": 390,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap capability-principle-inner",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        }
+      ],
+      "height": 3351,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/capacidades",
+      "viewport": 360,
+      "title": "Capacidades de engenharia | Napse",
+      "heading": "Tecnologia moldada pelo trabalho que precisa acontecer.",
+      "width": 360,
+      "innerWidth": 360,
+      "clientWidth": 360,
+      "bodyWidth": 360,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap capability-principle-inner",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        },
+        {
+          "tag": "A",
+          "className": "text-link",
+          "scrollWidth": 86,
+          "clientWidth": 83
+        }
+      ],
+      "height": 3497,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/engenharia-de-ia",
+      "viewport": 1440,
+      "title": "Engenharia de IA | Napse",
+      "heading": "Sistemas agênticos com contexto, limites e avaliação.",
+      "width": 1440,
+      "innerWidth": 1440,
+      "clientWidth": 1440,
+      "bodyWidth": 1440,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap governance-layout",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        }
+      ],
+      "internalOverflow": [],
+      "height": 3136,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/engenharia-de-ia",
+      "viewport": 1280,
+      "title": "Engenharia de IA | Napse",
+      "heading": "Sistemas agênticos com contexto, limites e avaliação.",
+      "width": 1280,
+      "innerWidth": 1280,
+      "clientWidth": 1280,
+      "bodyWidth": 1280,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap governance-layout",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        }
+      ],
+      "internalOverflow": [],
+      "height": 3150,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/engenharia-de-ia",
+      "viewport": 768,
+      "title": "Engenharia de IA | Napse",
+      "heading": "Sistemas agênticos com contexto, limites e avaliação.",
+      "width": 768,
+      "innerWidth": 768,
+      "clientWidth": 768,
+      "bodyWidth": 768,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap governance-layout",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        }
+      ],
+      "internalOverflow": [],
+      "height": 2980,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/engenharia-de-ia",
+      "viewport": 390,
+      "title": "Engenharia de IA | Napse",
+      "heading": "Sistemas agênticos com contexto, limites e avaliação.",
+      "width": 390,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "bodyWidth": 390,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap governance-layout",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "DIV",
+          "className": "wrap",
+          "scrollWidth": 352,
+          "clientWidth": 348
+        },
+        {
+          "tag": "DIV",
+          "className": "",
+          "scrollWidth": 352,
+          "clientWidth": 348
+        },
+        {
+          "tag": "DIV",
+          "className": "architecture-module",
+          "scrollWidth": 352,
+          "clientWidth": 348
+        },
+        {
+          "tag": "DIV",
+          "className": "architecture-stage",
+          "scrollWidth": 352,
+          "clientWidth": 348
+        }
+      ],
+      "height": 3479,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/engenharia-de-ia",
+      "viewport": 360,
+      "title": "Engenharia de IA | Napse",
+      "heading": "Sistemas agênticos com contexto, limites e avaliação.",
+      "width": 360,
+      "innerWidth": 360,
+      "clientWidth": 360,
+      "bodyWidth": 360,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap governance-layout",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "DIV",
+          "className": "wrap",
+          "scrollWidth": 322,
+          "clientWidth": 318
+        },
+        {
+          "tag": "DIV",
+          "className": "",
+          "scrollWidth": 322,
+          "clientWidth": 318
+        },
+        {
+          "tag": "DIV",
+          "className": "architecture-module",
+          "scrollWidth": 322,
+          "clientWidth": 318
+        },
+        {
+          "tag": "DIV",
+          "className": "architecture-stage",
+          "scrollWidth": 322,
+          "clientWidth": 318
+        }
+      ],
+      "height": 3577,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/metodo",
+      "viewport": 1440,
+      "title": "Método de trabalho | Napse",
+      "heading": "Da necessidade à solução em produção.",
+      "width": 1440,
+      "innerWidth": 1440,
+      "clientWidth": 1440,
+      "bodyWidth": 1440,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap method-output-inner",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        }
+      ],
+      "internalOverflow": [],
+      "height": 2436,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/metodo",
+      "viewport": 1280,
+      "title": "Método de trabalho | Napse",
+      "heading": "Da necessidade à solução em produção.",
+      "width": 1280,
+      "innerWidth": 1280,
+      "clientWidth": 1280,
+      "bodyWidth": 1280,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap method-output-inner",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        }
+      ],
+      "internalOverflow": [],
+      "height": 2416,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/metodo",
+      "viewport": 768,
+      "title": "Método de trabalho | Napse",
+      "heading": "Da necessidade à solução em produção.",
+      "width": 768,
+      "innerWidth": 768,
+      "clientWidth": 768,
+      "bodyWidth": 768,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap method-output-inner",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        }
+      ],
+      "internalOverflow": [],
+      "height": 2323,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/metodo",
+      "viewport": 390,
+      "title": "Método de trabalho | Napse",
+      "heading": "Da necessidade à solução em produção.",
+      "width": 390,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "bodyWidth": 390,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap method-output-inner",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        }
+      ],
+      "internalOverflow": [],
+      "height": 2671,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/metodo",
+      "viewport": 360,
+      "title": "Método de trabalho | Napse",
+      "heading": "Da necessidade à solução em produção.",
+      "width": 360,
+      "innerWidth": 360,
+      "clientWidth": 360,
+      "bodyWidth": 360,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap method-output-inner",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        }
+      ],
+      "internalOverflow": [],
+      "height": 2806,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/demonstracoes",
+      "viewport": 1440,
+      "title": "Demonstrações conceituais | Napse",
+      "heading": "Uma ideia de fluxo, tornada visível.",
+      "width": 1440,
+      "innerWidth": 1440,
+      "clientWidth": 1440,
+      "bodyWidth": 1440,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        }
+      ],
+      "internalOverflow": [],
+      "height": 2372,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/demonstracoes",
+      "viewport": 1280,
+      "title": "Demonstrações conceituais | Napse",
+      "heading": "Uma ideia de fluxo, tornada visível.",
+      "width": 1280,
+      "innerWidth": 1280,
+      "clientWidth": 1280,
+      "bodyWidth": 1280,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        }
+      ],
+      "internalOverflow": [],
+      "height": 2352,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/demonstracoes",
+      "viewport": 768,
+      "title": "Demonstrações conceituais | Napse",
+      "heading": "Uma ideia de fluxo, tornada visível.",
+      "width": 768,
+      "innerWidth": 768,
+      "clientWidth": 768,
+      "bodyWidth": 768,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        }
+      ],
+      "internalOverflow": [],
+      "height": 2297,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/demonstracoes",
+      "viewport": 390,
+      "title": "Demonstrações conceituais | Napse",
+      "heading": "Uma ideia de fluxo, tornada visível.",
+      "width": 390,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "bodyWidth": 390,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        }
+      ],
+      "internalOverflow": [],
+      "height": 2750,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/demonstracoes",
+      "viewport": 360,
+      "title": "Demonstrações conceituais | Napse",
+      "heading": "Uma ideia de fluxo, tornada visível.",
+      "width": 360,
+      "innerWidth": 360,
+      "clientWidth": 360,
+      "bodyWidth": 360,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        }
+      ],
+      "internalOverflow": [],
+      "height": 2903,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/empresa",
+      "viewport": 1440,
+      "title": "Empresa | Napse Digital Solutions",
+      "heading": "Engenharia digital para necessidades reais de operação.",
+      "width": 1440,
+      "innerWidth": 1440,
+      "clientWidth": 1440,
+      "bodyWidth": 1440,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap company-statement-inner",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap company-principles-inner",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "DIV",
+          "className": "",
+          "scrollWidth": 405,
+          "clientWidth": 180
+        },
+        {
+          "tag": "P",
+          "className": "",
+          "scrollWidth": 405,
+          "clientWidth": 180
+        }
+      ],
+      "height": 3805,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/empresa",
+      "viewport": 1280,
+      "title": "Empresa | Napse Digital Solutions",
+      "heading": "Engenharia digital para necessidades reais de operação.",
+      "width": 1280,
+      "innerWidth": 1280,
+      "clientWidth": 1280,
+      "bodyWidth": 1280,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap company-statement-inner",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap company-principles-inner",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "DIV",
+          "className": "",
+          "scrollWidth": 405,
+          "clientWidth": 180
+        },
+        {
+          "tag": "P",
+          "className": "",
+          "scrollWidth": 405,
+          "clientWidth": 180
+        }
+      ],
+      "height": 3744,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/empresa",
+      "viewport": 768,
+      "title": "Empresa | Napse Digital Solutions",
+      "heading": "Engenharia digital para necessidades reais de operação.",
+      "width": 768,
+      "innerWidth": 768,
+      "clientWidth": 768,
+      "bodyWidth": 768,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap company-statement-inner",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap company-principles-inner",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        }
+      ],
+      "internalOverflow": [
+        {
+          "tag": "DIV",
+          "className": "",
+          "scrollWidth": 253,
+          "clientWidth": 180
+        },
+        {
+          "tag": "P",
+          "className": "",
+          "scrollWidth": 253,
+          "clientWidth": 180
+        }
+      ],
+      "height": 2936,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/empresa",
+      "viewport": 390,
+      "title": "Empresa | Napse Digital Solutions",
+      "heading": "Engenharia digital para necessidades reais de operação.",
+      "width": 390,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "bodyWidth": 390,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap company-statement-inner",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap company-principles-inner",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        }
+      ],
+      "internalOverflow": [],
+      "height": 3115,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/empresa",
+      "viewport": 360,
+      "title": "Empresa | Napse Digital Solutions",
+      "heading": "Engenharia digital para necessidades reais de operação.",
+      "width": 360,
+      "innerWidth": 360,
+      "clientWidth": 360,
+      "bodyWidth": 360,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap company-statement-inner",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap company-principles-inner",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "final-cta-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        }
+      ],
+      "internalOverflow": [],
+      "height": 3246,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": false,
+          "loaded": false
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/contato",
+      "viewport": 1440,
+      "title": "Contato | Napse Digital Solutions",
+      "heading": "Vamos entender o processo que precisa de uma solução melhor.",
+      "width": 1440,
+      "innerWidth": 1440,
+      "clientWidth": 1440,
+      "bodyWidth": 1440,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "wrap contact-layout",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 100,
+          "right": 1340,
+          "width": 1240
+        }
+      ],
+      "internalOverflow": [],
+      "height": 1641,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/contato",
+      "viewport": 1280,
+      "title": "Contato | Napse Digital Solutions",
+      "heading": "Vamos entender o processo que precisa de uma solução melhor.",
+      "width": 1280,
+      "innerWidth": 1280,
+      "clientWidth": 1280,
+      "bodyWidth": 1280,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "wrap contact-layout",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 79,
+          "right": 1201,
+          "width": 1121
+        }
+      ],
+      "internalOverflow": [],
+      "height": 1609,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/contato",
+      "viewport": 768,
+      "title": "Contato | Napse Digital Solutions",
+      "heading": "Vamos entender o processo que precisa de uma solução melhor.",
+      "width": 768,
+      "innerWidth": 768,
+      "clientWidth": 768,
+      "bodyWidth": 768,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "wrap contact-layout",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 38,
+          "right": 730,
+          "width": 691
+        }
+      ],
+      "internalOverflow": [],
+      "height": 1410,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/contato",
+      "viewport": 390,
+      "title": "Contato | Napse Digital Solutions",
+      "heading": "Vamos entender o processo que precisa de uma solução melhor.",
+      "width": 390,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "bodyWidth": 390,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "wrap contact-layout",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 369,
+          "width": 348
+        }
+      ],
+      "internalOverflow": [],
+      "height": 1959,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        }
+      ],
+      "unnamedLinks": 0
+    },
+    {
+      "route": "/contato",
+      "viewport": 360,
+      "title": "Contato | Napse Digital Solutions",
+      "heading": "Vamos entender o processo que precisa de uma solução melhor.",
+      "width": 360,
+      "innerWidth": 360,
+      "clientWidth": 360,
+      "bodyWidth": 360,
+      "wraps": [
+        {
+          "className": "header-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-inner wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "page-hero-footer wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "wrap contact-layout",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-main wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        },
+        {
+          "className": "footer-bottom wrap",
+          "left": 21,
+          "right": 339,
+          "width": 318
+        }
+      ],
+      "internalOverflow": [],
+      "height": 1979,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4174/assets/brand-lockup-original.png",
+          "complete": true,
+          "loaded": true
+        }
+      ],
+      "unnamedLinks": 0
+    }
+  ],
+  "errors": [],
+  "captures": [
+    "review\\captures\\home-desktop-viewport.png",
+    "review\\captures\\home-desktop-full.png",
+    "review\\captures\\home-mobile-viewport.png",
+    "review\\captures\\home-mobile-full.png",
+    "review\\captures\\capacidades-desktop-viewport.png",
+    "review\\captures\\capacidades-desktop-full.png",
+    "review\\captures\\capacidades-mobile-viewport.png",
+    "review\\captures\\capacidades-mobile-full.png",
+    "review\\captures\\engenharia-de-ia-desktop-viewport.png",
+    "review\\captures\\engenharia-de-ia-desktop-full.png",
+    "review\\captures\\engenharia-de-ia-mobile-viewport.png",
+    "review\\captures\\engenharia-de-ia-mobile-full.png",
+    "review\\captures\\metodo-desktop-viewport.png",
+    "review\\captures\\metodo-desktop-full.png",
+    "review\\captures\\metodo-mobile-viewport.png",
+    "review\\captures\\metodo-mobile-full.png",
+    "review\\captures\\demonstracoes-desktop-viewport.png",
+    "review\\captures\\demonstracoes-desktop-full.png",
+    "review\\captures\\demonstracoes-mobile-viewport.png",
+    "review\\captures\\demonstracoes-mobile-full.png",
+    "review\\captures\\empresa-desktop-viewport.png",
+    "review\\captures\\empresa-desktop-full.png",
+    "review\\captures\\empresa-mobile-viewport.png",
+    "review\\captures\\empresa-mobile-full.png",
+    "review\\captures\\contato-desktop-viewport.png",
+    "review\\captures\\contato-desktop-full.png",
+    "review\\captures\\contato-mobile-viewport.png",
+    "review\\captures\\contato-mobile-full.png"
+  ],
+  "interactionChecks": [
+    "mobile navigation opens, closes with Escape, and closes after route navigation",
+    "FAQ opens from keyboard-accessible native details control",
+    "architecture nodes update contextual details",
+    "method steps update the explanatory panel",
+    "local demo reaches review state without external requests",
+    "reduced-motion browser preference is honored",
+    "contact WhatsApp action is visible in the first desktop viewport"
+  ]
+}

@@ -1,0 +1,3 @@
+# pack-refs with: peeled fully-peeled sorted 
+c8232baf91729ef0c652eacb1ab51e7ab8fa9caa refs/remotes/origin/feat/reference-library-workspace
+4b05f3bd4d0beb8aa2f25f4f42262540ba91623b refs/remotes/origin/main

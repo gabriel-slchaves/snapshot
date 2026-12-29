@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:napse:schemas:registro-evento:v0",
+  "title": "Registro de evento",
+  "description": "Contrato mínimo de um fato imutável registrado pela operação Napse.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "tipo": { "type": "string", "minLength": 1 },
+    "ator": { "type": "string", "minLength": 1 },
+    "origem": { "type": "string", "minLength": 1 },
+    "correlacao_id": { "type": ["string", "null"] },
+    "dados": { "type": "object", "additionalProperties": true },
+    "severidade": {
+      "type": "string",
+      "enum": ["critico", "alto", "medio", "baixo", "informativo"]
+    },
+    "criado_em": { "type": "string", "format": "date-time" }
+  },
+  "required": ["id", "tipo", "ator", "origem", "correlacao_id", "dados", "severidade", "criado_em"]
+}

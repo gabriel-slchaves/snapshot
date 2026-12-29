@@ -1,0 +1,203 @@
+{
+  "organizacao": {
+    "nome": "Napse",
+    "modo": "operacao_interna_ai_first",
+    "fase_atual": "strategy_assessment",
+    "estado_fonte_da_verdade": "bootstrap_local",
+    "atualizado_em": "2026-07-23T19:30:00-03:00",
+    "cenario_em_avaliacao": "greenfield_com_reaproveitamento_seletivo",
+    "natureza_do_cenario": "hipotese_nao_decisao"
+  },
+  "projetos": [
+    {
+      "nome": "naf-sdk",
+      "caminho": "naf-sdk",
+      "tipo": "framework_central",
+      "status": "ativo",
+      "prioridade": "p0",
+      "descricao": "Fonte técnica canônica do catálogo único de agentes, compartilhado por CLI, API e web, com provedores locais selecionáveis por execução.",
+      "evidencias": [
+        "naf-sdk/README.md",
+        "naf-sdk/pyproject.toml",
+        "diagnostico-naf-sdk.md",
+        "fluxos-naf-sdk.md",
+        ".napse/decisions/0003-fonte-canonica-naf-sdk-inventory-agent.md",
+        ".napse/decisions/0004-catalogo-unico-de-agentes.md",
+        "naf-sdk/agents/inventory/agent.json",
+        "naf-sdk/agents/local-assistant/agent.json",
+        "naf-sdk/docs/architecture/agent-catalog-multisurface-v0.md",
+        ".napse/outputs/inventory-agent-2026-07-23.json"
+      ],
+      "duvidas": [
+        "A cópia local não possui metadados Git próprios; a estratégia de versionamento continua pendente."
+      ]
+    },
+    {
+      "nome": "Napse Agents",
+      "caminho": "Napse Agents",
+      "tipo": "agentes_internos",
+      "status": "congelado",
+      "prioridade": "p0",
+      "descricao": "Área congelada durante o Dia 3; contém um worktree quebrado e divergente que não é fonte canônica para novas implementações.",
+      "evidencias": [
+        "Napse Agents/naf-sdk-web/.git",
+        "Napse Agents/naf-sdk-web/pyproject.toml",
+        "Napse Agents/napse-knowledge-system/INVENTORY.md",
+        ".napse/decisions/0003-fonte-canonica-naf-sdk-inventory-agent.md"
+      ],
+      "duvidas": [
+        "Definir em decisão futura se naf-sdk-web será recuperado, arquivado ou removido após preservação de divergências relevantes."
+      ]
+    },
+    {
+      "nome": "MedCortex",
+      "caminho": "MedCortex",
+      "tipo": "produto_vertical",
+      "status": "pausado_para_auditoria",
+      "prioridade": "p1",
+      "descricao": "Vertical da Napse derivada do ClinicCortex, pausada até inventário, auditoria de segurança e backlog limpo.",
+      "evidencias": [
+        "MedCortex/README.md",
+        "MedCortex/package.json",
+        "MedCortex/packages/cortexos-contracts/package.json",
+        "medcortex-reaproveitamento-cliniccortex.md"
+      ],
+      "duvidas": [
+        "A cópia local não possui metadados Git próprios; não foi possível confirmar histórico e branch.",
+        "Confirmar quais módulos herdados continuam válidos e quais permanecem congelados."
+      ]
+    },
+    {
+      "nome": "ClinicCortex",
+      "caminho": "ClinicCortex",
+      "tipo": "ativo_legado_ou_fonte",
+      "status": "congelado_candidato_a_reaproveitamento",
+      "prioridade": "p2",
+      "descricao": "Ativo legado preservado e fonte de reaproveitamento para o MedCortex; o repositório possui muitas alterações locais pré-existentes.",
+      "evidencias": [
+        "ClinicCortex/.git",
+        "ClinicCortex/package.json",
+        "ClinicCortex/docs/MVP.md",
+        "ClinicCortex/docs/adr/0001-postgres-supabase-retirement.md"
+      ],
+      "duvidas": [
+        "Definir o responsável e o destino das 107 alterações locais observadas na branch homolog.",
+        "Confirmar a linha de base exata utilizada no fork do MedCortex."
+      ]
+    },
+    {
+      "nome": "CortexOS",
+      "caminho": "CortexOS",
+      "tipo": "experimento_arquivado",
+      "status": "arquivado_somente_leitura",
+      "prioridade": "p2",
+      "descricao": "Experimento arquivado que não representa a camada conceitual CortexOS vigente e não deve receber desenvolvimento.",
+      "evidencias": [
+        "CortexOS/ARQUIVADO.md",
+        "CortexOS/README.md",
+        "CortexOS/langgraph-api/package.json"
+      ],
+      "duvidas": [
+        "Confirmar se a pasta deve permanecer na raiz ou ser movida para o arquivo histórico em decisão futura."
+      ]
+    },
+    {
+      "nome": "Napse Lab",
+      "caminho": "Napse Lab",
+      "tipo": "area_de_experimentacao",
+      "status": "pausado",
+      "prioridade": "p3",
+      "descricao": "Laboratório de ofertas, posicionamento e páginas estáticas, congelado durante a fundação operacional.",
+      "evidencias": [
+        "Napse Lab/README.md",
+        "Napse Lab/STRATEGY.md",
+        "Napse Lab/OPS-MAP.md"
+      ],
+      "duvidas": [
+        "Definir responsável, política de retenção e critério para promover experimentos a ativos oficiais."
+      ]
+    },
+    {
+      "nome": "_archive",
+      "caminho": "_archive",
+      "tipo": "arquivo_historico",
+      "status": "somente_leitura",
+      "prioridade": "p3",
+      "descricao": "Arquivos e ativos históricos preservados, incluindo ClinicCortex v1, design e o repositório Chavess.",
+      "evidencias": [
+        "_archive/cliniccortex_v1/package.json",
+        "_archive/harness/chavess/.git",
+        "_archive/harness/chavess/README.md"
+      ],
+      "duvidas": [
+        "Definir política de retenção e quais dependências ou artefatos gerados podem ser descartados após aprovação humana."
+      ]
+    }
+  ],
+  "regras": {
+    "idioma_operacional": "pt-BR",
+    "nao_deletar_ativos": true,
+    "nao_mover_pastas_grandes": true,
+    "nao_refatorar_codigo": true,
+    "web_ui_deve_consumir_api_canonica": true,
+    "nao_iniciar_mcp_gateway_ainda": true,
+    "priorizar_agentes_headless": true,
+    "ferramentas_externas_sao_temporarias": true,
+    "incerteza_exige_status_de_auditoria": true,
+    "provedor_local_deve_ser_selecionavel": true,
+    "provedor_local_padrao_atual": "lm_studio",
+    "fallback_remoto_automatico": false
+  },
+  "excecoes_tecnicas": [
+    {
+      "termo": "AI-first",
+      "motivo": "Expressão estratégica já estabelecida para o modo operacional da organização.",
+      "escopo": "posicionamento e identificação do modo operacional"
+    },
+    {
+      "termo": "Git, branch e worktree",
+      "motivo": "Nomes próprios e conceitos da ferramenta externa de versionamento.",
+      "escopo": "auditoria de repositórios"
+    },
+    {
+      "termo": "JSON Schema e suas palavras reservadas",
+      "motivo": "Padrão externo cuja sintaxe exige chaves como $schema, $id, type, properties, required e format.",
+      "escopo": "schemas internos"
+    },
+    {
+      "termo": "CLI, UI, MCP, SaaS e headless",
+      "motivo": "Convenções técnicas consolidadas; o significado operacional será explicado em português-br.",
+      "escopo": "documentação técnica e regras de arquitetura"
+    },
+    {
+      "termo": "NAF-SDK, LangGraph e nomes de fornecedores ou pacotes",
+      "motivo": "Nomes próprios, APIs e pacotes externos não devem ser traduzidos.",
+      "escopo": "todo o workspace"
+    },
+    {
+      "termo": "napse.registry.json, inventory-v0.md e prompt-inventory-agent-v0.md",
+      "motivo": "Nomes de arquivos preexistente ou explicitamente exigidos pelo briefing operacional.",
+      "escopo": "arquivos operacionais"
+    },
+    {
+      "termo": "status",
+      "motivo": "Termo de uso corrente em português técnico e chave prescrita nos contratos do Dia 2; seus valores permanecem em português-br.",
+      "escopo": "registry e schemas internos"
+    },
+    {
+      "termo": "workspace, registry, Inventory Agent, manifest, lockfile e build",
+      "motivo": "Termos técnicos ou nomes operacionais prescritos pelo briefing; em prosa são acompanhados de contexto em português-br.",
+      "escopo": "auditoria, mapas técnicos e prompt do agente"
+    }
+  ],
+  "proximas_acoes": [
+    "Aprovar ou corrigir o roadmap operacional da etapa Strategy.",
+    "Fechar a tese da Napse e o mapa de produtos e fronteiras.",
+    "Criar o glossário e o catálogo inicial de regras de negócio.",
+    "Produzir a matriz de disposição dos sete ativos sem descartar arquivos.",
+    "Comparar cenários de repositório canônico: evolução, greenfield e modelo híbrido.",
+    "Resolver a autoridade relativa de Notion, Git, tracker e .napse.",
+    "Definir o primeiro caso de uso completo da Software Factory.",
+    "Realizar o Gate G0 antes de iniciar reconstrução ou nova fundação."
+  ]
+}

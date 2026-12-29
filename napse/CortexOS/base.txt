@@ -1,0 +1,451 @@
+Perfeito. Vou organizar isso como uma **arquitetura inicial de telas** para depois virar prompts de wireframe.
+
+A base conceitual que aparece no artigo é: centralizar consumo e criação, unir analógico e digital, transformar pensamentos em estrutura, limitar ruído informacional e criar um sistema pessoal para tirar ideias do papel com mais consciência. 
+
+# 1. Ideia central do produto
+
+O software é um **assistente de criação, organização e execução de ideias**.
+
+Ele não é apenas um chat com IA. Ele funciona como um sistema operacional pessoal/profissional onde o usuário pode:
+
+* enviar qualquer entrada: texto, imagem, áudio, arquivo, link ou código;
+* transformar entradas soltas em ideias, projetos, recursos ou tarefas;
+* visualizar conexões entre pensamentos, arquivos e metas;
+* acompanhar evolução de projetos;
+* criar documentos, templates, planos e estruturas com auxílio da IA;
+* manter um vault pessoal no estilo Obsidian, mas orientado à ação, exploração e execução.
+
+A promessa principal poderia ser:
+
+> “Tire ideias do papel com um assistente que entende, organiza, conecta e transforma seus pensamentos em projetos reais.”
+
+# 2. Estrutura macro do sistema
+
+A arquitetura inicial pode ser dividida em 6 áreas principais:
+
+## 1. Home / Chat Assistente
+
+Baseada na imagem 1.
+
+Essa é a tela inicial do aplicativo. O usuário chega e simplesmente envia algo.
+
+Função:
+
+* conversar com a IA;
+* enviar texto, áudio, imagem ou arquivo;
+* pedir ajuda para estruturar uma ideia;
+* transformar entrada em projeto, nota, recurso, tarefa ou template;
+* deixar o modelo decidir a melhor próxima ação.
+
+Componentes principais:
+
+* área central de chat;
+* campo multimodal de input;
+* botões rápidos: “Nova ideia”, “Enviar arquivo”, “Gravar áudio”, “Criar projeto”;
+* sugestões da IA;
+* histórico recente de interações;
+* ações inteligentes depois da resposta: “salvar no inbox”, “transformar em projeto”, “criar plano”, “abrir no vault”.
+
+---
+
+## 2. Inbox / Entradas
+
+Baseada na imagem 2.
+
+Essa tela reúne tudo que entrou no sistema e ainda precisa ser tratado.
+
+Função:
+
+* exibir ideias, projetos, recursos, arquivos e pensamentos capturados;
+* permitir que o usuário categorize cada item;
+* sugerir ícones, cores e temas com ajuda da IA;
+* funcionar como triagem antes de enviar algo para o vault definitivo.
+
+Tipos de entrada:
+
+* ideia;
+* projeto;
+* recurso;
+* arquivo;
+* nota;
+* template;
+* áudio transcrito;
+* imagem interpretada;
+* link salvo;
+* pensamento rápido.
+
+Componentes principais:
+
+* cards em formato de bolinhas/ícones;
+* ícone personalizável por usuário;
+* sugestão visual feita pela IA;
+* filtros: “ideias”, “projetos”, “arquivos”, “recursos”, “não classificados”;
+* botão “processar com IA”;
+* ação “mover para vault”;
+* ação “transformar em projeto”.
+
+Essa tela é importante porque separa **captura** de **organização**. O usuário não precisa decidir tudo na hora.
+
+---
+
+## 3. Vault / Biblioteca de Conhecimento
+
+Inspirada na imagem 67 e na lógica de pastas.
+
+Essa é a estrutura onde tudo fica armazenado de forma organizada.
+
+Sugestão inicial de arquitetura:
+
+```text
+Home
+Inbox
+
+History
+  Archive
+  Calendar
+
+Knowledge
+  Areas
+  Atlas-MOCs
+  Resources
+
+System
+  Inbox
+  Scripts
+  Server
+  Templates
+
+Work
+  Efforts
+  Projects
+```
+
+Adaptação para o SaaS:
+
+```text
+Home
+Inbox
+Vault
+  Ideias
+  Projetos
+  Recursos
+  Arquivos
+  Templates
+  Notas
+  Áreas
+  Arquivo morto
+Work
+  Projetos ativos
+  Esforços
+  Metas
+  Entregas
+System
+  Configurações
+  Automações
+  Modelos de IA
+  Templates globais
+History
+  Calendário
+  Histórico de decisões
+  Arquivo
+```
+
+Função:
+
+* armazenar tudo que foi processado;
+* organizar conhecimento pessoal/profissional;
+* conectar notas, ideias e projetos;
+* manter histórico de evolução;
+* permitir busca semântica com IA.
+
+Componentes principais:
+
+* sidebar com estrutura de pastas;
+* área central com arquivos/cards;
+* busca global;
+* tags;
+* filtros por tipo;
+* visão em lista, grade ou grafo;
+* botão “novo item”.
+
+---
+
+## 4. Visualizador / Editor de Arquivos
+
+Baseado na imagem 3.
+
+Essa tela mostra qualquer conteúdo armazenado no sistema.
+
+Função:
+
+* abrir arquivos `.md`, `.txt`, `.json`, `.html`, código, imagem, áudio transcrito ou documento;
+* permitir leitura, edição e análise;
+* usar IA para resumir, explicar, reformatar ou transformar o conteúdo.
+
+Componentes principais:
+
+* sidebar com metadados do arquivo;
+* editor/preview principal;
+* painel lateral de IA;
+* histórico de versões;
+* conexões relacionadas;
+* ações rápidas: “resumir”, “extrair tarefas”, “transformar em projeto”, “gerar template”, “criar mapa mental”.
+
+Essa tela é o lugar onde uma ideia deixa de ser apenas uma entrada e começa a virar material trabalhável.
+
+---
+
+## 5. Graph / Mapa de Conexões
+
+Baseado na imagem 4.
+
+Essa tela representa as relações entre ideias, projetos, notas e arquivos.
+
+Função:
+
+* visualizar conexões entre pensamentos;
+* mostrar contexto;
+* revelar padrões;
+* ajudar na exploração de ideias;
+* conectar metas, datas, arquivos e decisões.
+
+Componentes principais:
+
+* grafo central com nós;
+* nós para ideias, projetos, recursos, arquivos e metas;
+* linhas representando relações;
+* painel lateral com detalhes do nó selecionado;
+* filtros por data, tipo, projeto, área ou prioridade;
+* opção “gerar conexões com IA”;
+* opção “explicar este mapa”.
+
+Essa tela deve ser mais do que um grafo bonito. Ela precisa ajudar o usuário a pensar.
+
+---
+
+## 6. Projetos / Execução
+
+Essa tela não apareceu diretamente nos desenhos, mas é necessária para o produto fazer sentido.
+
+Função:
+
+* transformar ideias em projetos executáveis;
+* dividir objetivos em etapas;
+* acompanhar progresso;
+* conectar tarefas com arquivos, notas e metas;
+* criar planos com ajuda da IA.
+
+Componentes principais:
+
+* lista de projetos;
+* status: ideia, planejando, ativo, pausado, concluído;
+* visão kanban;
+* visão timeline;
+* metas;
+* tarefas;
+* arquivos relacionados;
+* notas conectadas;
+* assistente do projeto.
+
+Essa tela responde à parte da anotação: “acompanhar e dividir o que fazer com eles”.
+
+# 3. Fluxo principal do usuário
+
+O fluxo mais importante pode ser este:
+
+```text
+Usuário envia algo no Chat
+↓
+IA interpreta a entrada
+↓
+Sistema salva como item no Inbox
+↓
+Usuário ou IA classifica: ideia, projeto, recurso, arquivo ou tarefa
+↓
+Item vai para o Vault
+↓
+Sistema cria conexões no Graph
+↓
+Se for acionável, vira Projeto
+↓
+Projeto recebe metas, tarefas, datas e arquivos relacionados
+↓
+Usuário acompanha evolução
+```
+
+Esse fluxo mantém a essência do produto: **capturar → entender → organizar → conectar → executar**.
+
+# 4. Modelo mental das telas
+
+Eu organizaria o produto em 5 verbos:
+
+## Capturar
+
+Tela principal: **Home / Chat**
+
+O usuário joga qualquer coisa no sistema.
+
+## Triar
+
+Tela principal: **Inbox**
+
+O sistema ajuda a decidir o que aquilo é.
+
+## Organizar
+
+Tela principal: **Vault**
+
+Tudo encontra um lugar.
+
+## Conectar
+
+Tela principal: **Graph**
+
+O usuário entende relações e contexto.
+
+## Executar
+
+Tela principal: **Projetos**
+
+Ideias viram planos, metas e entregas.
+
+# 5. Entidades principais do sistema
+
+Para o wireframe e também para o backend futuramente, eu trataria tudo como um `Item`.
+
+Um `Item` pode ser:
+
+```text
+Ideia
+Projeto
+Nota
+Arquivo
+Recurso
+Template
+Tarefa
+Meta
+Área
+Entrada de inbox
+```
+
+Cada item teria:
+
+```text
+Título
+Tipo
+Descrição
+Ícone
+Cor/tema
+Status
+Tags
+Data de criação
+Última atualização
+Fonte de origem
+Relacionamentos
+Arquivos anexados
+Resumo gerado por IA
+Próximas ações sugeridas
+```
+
+Isso deixa o sistema flexível. Uma ideia pode virar projeto. Um arquivo pode virar recurso. Uma conversa pode virar nota. Uma nota pode virar tarefa.
+
+# 6. Primeira proposta de navegação
+
+Eu começaria com esta sidebar:
+
+```text
+Home
+Inbox
+Vault
+Graph
+Projetos
+Calendário
+Templates
+Automações
+Configurações
+```
+
+E dentro do Vault:
+
+```text
+Ideias
+Projetos
+Recursos
+Arquivos
+Notas
+Áreas
+Templates
+Arquivo
+```
+
+A versão mais limpa para MVP seria:
+
+```text
+Home
+Inbox
+Vault
+Graph
+Projects
+Templates
+Settings
+```
+
+# 7. Telas que devemos definir primeiro
+
+Para gerar bons wireframes depois, eu começaria por estas 7 telas:
+
+1. **Home Chat Multimodal**
+   Tela inicial com input de texto, áudio, imagem e arquivo.
+
+2. **Inbox de Ideias e Entradas**
+   Grade de itens capturados, com ícones personalizáveis.
+
+3. **Criar Nova Ideia/Projeto**
+   Fluxo guiado para transformar pensamento em estrutura.
+
+4. **Vault Explorer**
+   Navegação por pastas, arquivos, notas e recursos.
+
+5. **File Viewer / Editor**
+   Visualização e edição de conteúdo.
+
+6. **Graph View**
+   Mapa de conexões entre ideias, projetos, arquivos e metas.
+
+7. **Project Workspace**
+   Espaço de execução com tarefas, metas, timeline e contexto.
+
+# 8. Direção visual inicial
+
+Pelo que aparece nos desenhos, a interface deve parecer:
+
+* minimalista;
+* focada em pensamento;
+* com bastante espaço em branco;
+* parecida com uma mistura de ChatGPT, Obsidian, Notion e Linear;
+* com ícones circulares para ideias;
+* com personalização visual forte;
+* com uma sensação de “vault pessoal inteligente”.
+
+Eu evitaria uma estética muito corporativa no começo. O produto parece mais próximo de um **ambiente de pensamento e construção** do que de um painel empresarial tradicional.
+
+# 9. Próximo passo lógico
+
+Antes de gerar os prompts de wireframe, eu montaria um documento com esta estrutura:
+
+```text
+1. Visão do produto
+2. Público-alvo
+3. Princípios de UX
+4. Arquitetura de navegação
+5. Telas principais
+6. Função de cada tela
+7. Componentes de cada tela
+8. Fluxos principais
+9. Entidades do sistema
+10. Prompts individuais de wireframe
+```
+
+A partir do que você mandou, a arquitetura inicial mais forte seria:
+
+> Um SaaS de IA que funciona como um vault inteligente para capturar pensamentos, organizar ideias, conectar conhecimento e transformar tudo isso em projetos executáveis.

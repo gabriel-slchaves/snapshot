@@ -1,0 +1,20 @@
+# pack-refs with: peeled fully-peeled sorted 
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/feature/agenda-scheduling-agent
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/feature/ai-operational-chat
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/feature/data-tenant-integrity
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/feature/finance-clinic-ledger
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/feature/integrations-google-oauth
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/feature/messaging-onboarding-whatsapp
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/feature/operations-dashboard-services
+d118e2f19e079d62098dc1eab6bd23f4467c7abc refs/heads/feature/platform-reproducible-baseline
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/feature/privacy-landing-cookie-consent
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/feature/release-v1-gates
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/feature/security-platform-hardening
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/feature/ui-app-shell-settings
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/homolog
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/heads/main
+ab6064ba3d3820990bf37f3b1c14e2cc0cb6c7ea refs/remotes/origin/feature/platform-reproducible-baseline
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/remotes/origin/homolog
+06276eeab1e24ba1952cd2113951c2574d76f9c3 refs/remotes/origin/main
+d0c9f48f1013453400221d5a5db34be26f4fa3c7 refs/tags/baseline-v1-audit
+^3def7b31b61b0db5f0afed1f8daba742a94dcc94

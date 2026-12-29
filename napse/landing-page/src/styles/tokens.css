@@ -1,0 +1,32 @@
+:root {
+  color-scheme: dark;
+  --ink: #061F18;
+  --ink-2: #04130F;
+  --ink-3: #0A2C22;
+  --green-deep: #145C43;
+  --green: #29A87A;
+  --mint: #91DDB5;
+  --pale: #E7F7D4;
+  --paper: #F3F8F1;
+  --white: #F5FAF6;
+  --surface-sage: #EAF3E8;
+  --surface-mint: #E2EEE5;
+  --ink-soft: #18372C;
+  --body-dark: #3A5148;
+  --body-muted: #74847C;
+  --line-light: rgba(231, 247, 212, .17);
+  --line-dark: rgba(6, 31, 24, .16);
+  --font-display: 'Manrope', 'Arial', sans-serif;
+  --font-body: 'Inter', 'Arial', sans-serif;
+  --font-mono: 'DM Mono', 'Consolas', monospace;
+  --content-width: 1240px;
+  --gutter: clamp(22px, 6.2vw, 96px);
+  --space-section: clamp(84px, 10vw, 148px);
+  --motion-fast: 140ms;
+  --motion-normal: 220ms;
+  --motion-emphasis: 420ms;
+  --motion-scene: 650ms;
+  --ease-out: cubic-bezier(.23, 1, .32, 1);
+  --ease-in-out: cubic-bezier(.77, 0, .175, 1);
+  --ease-drawer: cubic-bezier(.32, .72, 0, 1);
+}

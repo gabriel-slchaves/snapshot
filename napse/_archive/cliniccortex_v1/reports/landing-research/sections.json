@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "id": "",
+    "heading": "Transforme conversas em consultas agendadas com um Agente Operacional de IA.",
+    "y": 0,
+    "height": 1000,
+    "label": "hero",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\01-hero.png"
+  },
+  {
+    "index": 1,
+    "id": "problema",
+    "heading": "O problema não é falta de demanda. É perda de conversão operacional.",
+    "y": 910,
+    "height": 1068,
+    "label": "problema",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\02-problema.png"
+  },
+  {
+    "index": 2,
+    "id": "",
+    "heading": "Um MVP com nexo causal direto: contexto + agenda + execução.",
+    "y": 1978,
+    "height": 872,
+    "label": "proposta-valor",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\03-proposta-valor.png"
+  },
+  {
+    "index": 3,
+    "id": "como-funciona",
+    "heading": "Da primeira mensagem ao agendamento confirmado.",
+    "y": 2850,
+    "height": 1928,
+    "label": "como-funciona",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\04-como-funciona.png"
+  },
+  {
+    "index": 4,
+    "id": "mvp",
+    "heading": "O primeiro módulo do CortexOS começa pela agenda.",
+    "y": 4778,
+    "height": 1014,
+    "label": "mvp",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\05-mvp.png"
+  },
+  {
+    "index": 5,
+    "id": "demo",
+    "heading": "Veja o ClinicCortex em ação",
+    "y": 5792,
+    "height": 920,
+    "label": "demo",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\06-demo.png"
+  },
+  {
+    "index": 6,
+    "id": "",
+    "heading": "Chatbots respondem. ClinicCortex opera.",
+    "y": 6712,
+    "height": 888,
+    "label": "comparacao",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\07-comparacao.png"
+  },
+  {
+    "index": 7,
+    "id": "seguranca",
+    "heading": "Inteligente por design. Controlado por segurança.",
+    "y": 7600,
+    "height": 806,
+    "label": "seguranca",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\08-seguranca.png"
+  },
+  {
+    "index": 8,
+    "id": "roadmap",
+    "heading": "Da agenda inteligente ao sistema operacional da clínica.",
+    "y": 8406,
+    "height": 838,
+    "label": "roadmap",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\09-roadmap.png"
+  },
+  {
+    "index": 9,
+    "id": "",
+    "heading": "Não medimos conversas. Medimos operação.",
+    "y": 9244,
+    "height": 948,
+    "label": "metricas",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\10-metricas.png"
+  },
+  {
+    "index": 10,
+    "id": "",
+    "heading": "Entre no Programa Fundador do ClinicCortex.",
+    "y": 10192,
+    "height": 1088,
+    "label": "programa-fundador",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\11-programa-fundador.png"
+  },
+  {
+    "index": 11,
+    "id": "",
+    "heading": "Perguntas frequentes",
+    "y": 11280,
+    "height": 888,
+    "label": "faq",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\12-faq.png"
+  },
+  {
+    "index": 12,
+    "id": "",
+    "heading": "Sua clínica não precisa de mais mensagens. Precisa de mais consultas marcadas.",
+    "y": 12168,
+    "height": 604,
+    "label": "cta-final",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\13-cta-final.png"
+  },
+  {
+    "index": 13,
+    "id": "",
+    "heading": "footer",
+    "y": 12772,
+    "height": 434,
+    "label": "footer",
+    "file": "C:\\Users\\Usuário\\Desktop\\cliniccortex_v1\\reports\\landing-research\\sections\\14-footer.png"
+  }
+]

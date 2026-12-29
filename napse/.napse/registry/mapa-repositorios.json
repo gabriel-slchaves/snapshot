@@ -1,0 +1,115 @@
+{
+  "gerado_em": "2026-07-06T15:26:35-03:00",
+  "workspace_raiz": "C:/Users/User/Desktop/napse",
+  "raiz_tem_git": false,
+  "repositorios_detectados": [
+    {
+      "nome": "ClinicCortex",
+      "caminho": "ClinicCortex",
+      "tipo": "repositorio_git",
+      "branch_atual": "homolog",
+      "commit_atual": "10cfecf",
+      "status_git": "com_alteracoes_locais",
+      "resumo_alteracoes": {
+        "total": 107,
+        "modificados": 45,
+        "deletados": 35,
+        "nao_rastreados": 27
+      },
+      "observacao": "Alterações locais pré-existentes foram somente observadas; nenhuma foi modificada pela auditoria."
+    },
+    {
+      "nome": "chavess",
+      "caminho": "_archive/harness/chavess",
+      "tipo": "repositorio_git_aninhado_arquivado",
+      "branch_atual": "main",
+      "commit_atual": "955bd03",
+      "status_git": "limpo",
+      "resumo_alteracoes": {
+        "total": 0,
+        "modificados": 0,
+        "deletados": 0,
+        "nao_rastreados": 0
+      },
+      "observacao": "Repositório limpo localizado dentro do arquivo histórico; não é uma raiz operacional ativa."
+    }
+  ],
+  "worktrees_ou_referencias_detectadas": [
+    {
+      "caminho": "Napse Agents/naf-sdk-web",
+      "marcador_git": "Napse Agents/naf-sdk-web/.git",
+      "destino_declarado": "C:/Users/Usuário/Desktop/naf sdk/.git/worktrees/naf-sdk-web",
+      "destino_existe": false,
+      "status": "referencia_quebrada",
+      "observacao": "A pasta contém conteúdo, mas comandos Git falham porque o destino externo do worktree não existe neste ambiente."
+    }
+  ],
+  "pastas_principais_sem_git": [
+    "naf-sdk",
+    "MedCortex",
+    "CortexOS",
+    "Napse Agents",
+    "Napse Lab",
+    "_archive"
+  ],
+  "duplicacoes_suspeitas": [
+    {
+      "ativos": [
+        "naf-sdk",
+        "Napse Agents/naf-sdk-web"
+      ],
+      "classificacao": "duplicacao_com_divergencia",
+      "confianca": "alta",
+      "evidencias": {
+        "arquivos_naf_sdk": 312,
+        "arquivos_naf_sdk_web": 304,
+        "caminhos_comuns": 302,
+        "conteudo_identico": 215,
+        "conteudo_diferente": 87,
+        "exclusivos_naf_sdk": 10,
+        "exclusivos_naf_sdk_web": 2
+      }
+    },
+    {
+      "ativos": [
+        "ClinicCortex",
+        "MedCortex"
+      ],
+      "classificacao": "fork_documentado_com_divergencia",
+      "confianca": "alta",
+      "evidencias": {
+        "caminhos_comuns": 92,
+        "conteudo_identico": 79,
+        "conteudo_diferente": 13,
+        "package_json_identico": false,
+        "lockfile_identico": false
+      }
+    },
+    {
+      "ativos": [
+        "CortexOS conceitual",
+        "CortexOS"
+      ],
+      "classificacao": "colisao_semantica_de_nome",
+      "confianca": "alta",
+      "evidencias": [
+        "CortexOS/ARQUIVADO.md",
+        "NAPSE_MANIFEST.md"
+      ]
+    }
+  ],
+  "artefatos_operacionais_nao_classificados": [
+    {
+      "caminho": ".agents",
+      "estado": "diretorio_vazio",
+      "observacao": "Diretório criado no mesmo intervalo do bootstrap operacional, sem conteúdo e sem papel confirmado; não foi registrado como projeto."
+    }
+  ],
+  "recomendacoes": [
+    "Não inicializar Git automaticamente na raiz.",
+    "Decidir entre versionar a raiz atual ou criar um repositório napse-ops antes de implementar agentes.",
+    "Definir qual cópia do NAF-SDK é canônica antes de recuperar ou remover o worktree quebrado.",
+    "Preservar o estado do ClinicCortex até que as 107 alterações locais tenham responsável e estratégia de integração.",
+    "Não desenvolver na pasta CortexOS arquivada."
+  ]
+}

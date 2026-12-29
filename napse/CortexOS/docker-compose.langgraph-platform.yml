@@ -1,0 +1,58 @@
+name: ${COMPOSE_PROJECT_NAME:-cortexos}
+
+services:
+  langgraph-redis:
+    image: redis:7
+    profiles: ["langgraph-platform"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 2s
+      retries: 10
+    restart: unless-stopped
+
+  langgraph-postgres:
+    image: postgres:16
+    profiles: ["langgraph-platform"]
+    ports:
+      - "${LANGGRAPH_POSTGRES_PORT:-5432}:5432"
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - langgraph_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      start_period: 10s
+      interval: 5s
+      timeout: 2s
+      retries: 10
+    restart: unless-stopped
+
+  langgraph-agent-server:
+    image: ${LANGGRAPH_AGENT_SERVER_IMAGE:-cortexos-langgraph-agent-server:local}
+    profiles: ["langgraph-platform"]
+    ports:
+      - "${LANGGRAPH_AGENT_SERVER_PORT:-8124}:8000"
+    env_file:
+      - path: ./.env
+        required: false
+    environment:
+      REDIS_URI: redis://langgraph-redis:6379
+      DATABASE_URI: postgres://postgres:postgres@langgraph-postgres:5432/postgres?sslmode=disable
+      LANGGRAPH_CLOUD_LICENSE_KEY: ${LANGGRAPH_CLOUD_LICENSE_KEY:-}
+      LANGSMITH_API_KEY: ${LANGSMITH_API_KEY:-}
+      LANGSMITH_ENDPOINT: ${LANGSMITH_ENDPOINT:-}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openai/gpt-oss-20b:free}
+      OPENROUTER_BASE_URL: ${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}
+    depends_on:
+      langgraph-redis:
+        condition: service_healthy
+      langgraph-postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  langgraph_postgres_data:

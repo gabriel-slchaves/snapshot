@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "cortexos": "./dist/agent.js:agent"
+  },
+  "env": "../.env"
+}

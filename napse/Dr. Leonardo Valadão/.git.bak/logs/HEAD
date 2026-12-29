@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 e1c227d9f70befd8faf75a84eda2379f9cdcd1c3 gabriel-slchaves <gabriel.slchaves@icloud.com> 1784040779 -0300	commit (initial): first commit
+e1c227d9f70befd8faf75a84eda2379f9cdcd1c3 0000000000000000000000000000000000000000 gabriel-slchaves <gabriel.slchaves@icloud.com> 1784040791 -0300	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 e1c227d9f70befd8faf75a84eda2379f9cdcd1c3 gabriel-slchaves <gabriel.slchaves@icloud.com> 1784040791 -0300	Branch: renamed refs/heads/master to refs/heads/main
+e1c227d9f70befd8faf75a84eda2379f9cdcd1c3 57d66e5cd823539fe0783daf51471289577fcd6a gabriel-slchaves <gabriel.slchaves@icloud.com> 1784042553 -0300	commit: build: fix vite config and gitignore for vercel deploy
+57d66e5cd823539fe0783daf51471289577fcd6a 5eb81a8823ce686dfa4f056d7be15346c51084d3 gabriel-slchaves <gabriel.slchaves@icloud.com> 1784043327 -0300	commit: fix: replace whileInView with animate to fix invisible sections

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:napse:schemas:execucao-agente:v0",
+  "title": "Execução de agente",
+  "description": "Contrato mínimo para registrar uma execução rastreável de agente.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "agente": { "type": "string", "minLength": 1 },
+    "missao": { "type": "string", "minLength": 1 },
+    "status": {
+      "type": "string",
+      "enum": [
+        "preparada",
+        "em_andamento",
+        "concluida",
+        "concluida_com_alertas",
+        "falhou",
+        "bloqueada",
+        "cancelada"
+      ]
+    },
+    "entrada": { "type": "object", "additionalProperties": true },
+    "saida": { "type": ["object", "null"], "additionalProperties": true },
+    "artefatos": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "eventos": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "custo_estimado": { "type": ["number", "null"], "minimum": 0 },
+    "duracao_ms": { "type": ["integer", "null"], "minimum": 0 },
+    "url_rastreamento": { "type": ["string", "null"], "format": "uri" },
+    "criado_em": { "type": "string", "format": "date-time" },
+    "finalizado_em": { "type": ["string", "null"], "format": "date-time" }
+  },
+  "required": [
+    "id",
+    "agente",
+    "missao",
+    "status",
+    "entrada",
+    "saida",
+    "artefatos",
+    "eventos",
+    "custo_estimado",
+    "duracao_ms",
+    "url_rastreamento",
+    "criado_em",
+    "finalizado_em"
+  ]
+}

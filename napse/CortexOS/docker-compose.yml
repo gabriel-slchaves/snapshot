@@ -1,0 +1,90 @@
+name: ${COMPOSE_PROJECT_NAME:-cortexos}
+
+services:
+  langgraph-api:
+    build:
+      context: ./langgraph-api
+    ports:
+      - "127.0.0.1:${LANGGRAPH_API_PORT:-8123}:8000"
+    env_file:
+      - path: ./.env
+        required: false
+    environment:
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openai/gpt-oss-20b:free}
+      OPENROUTER_BASE_URL: ${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}
+      OPENROUTER_SITE_NAME: ${OPENROUTER_SITE_NAME:-cortexOS}
+      OPENROUTER_SITE_URL: ${OPENROUTER_SITE_URL:-http://localhost:8123}
+      LANGSMITH_TRACING: ${LANGSMITH_TRACING:-false}
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:8000/ok').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+
+  openclaw-gateway:
+    image: ${OPENCLAW_IMAGE:-ghcr.io/openclaw/openclaw:latest}
+    ports:
+      - "127.0.0.1:${OPENCLAW_GATEWAY_PORT:-18789}:18789"
+    env_file:
+      - path: ./.env
+        required: false
+    environment:
+      TZ: ${OPENCLAW_TZ:-America/Sao_Paulo}
+      OPENCLAW_DISABLE_BONJOUR: ${OPENCLAW_DISABLE_BONJOUR:-1}
+      OPENCLAW_GATEWAY_TOKEN: ${OPENCLAW_GATEWAY_TOKEN:-cortexos-local-dev-token}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openai/gpt-oss-20b:free}
+    volumes:
+      - openclaw_config:/home/node/.openclaw
+      - openclaw_workspace:/workspace
+    command:
+      [
+        "node",
+        "dist/index.js",
+        "gateway",
+        "--bind",
+        "${OPENCLAW_GATEWAY_BIND:-auto}",
+        "--port",
+        "18789",
+        "--allow-unconfigured",
+      ]
+    depends_on:
+      langgraph-api:
+        condition: service_started
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - NET_RAW
+      - NET_ADMIN
+    restart: unless-stopped
+
+  openclaw-cli:
+    image: ${OPENCLAW_IMAGE:-ghcr.io/openclaw/openclaw:latest}
+    profiles: ["tools"]
+    env_file:
+      - path: ./.env
+        required: false
+    environment:
+      TZ: ${OPENCLAW_TZ:-America/Sao_Paulo}
+      OPENCLAW_GATEWAY_TOKEN: ${OPENCLAW_GATEWAY_TOKEN:-cortexos-local-dev-token}
+    volumes:
+      - openclaw_config:/home/node/.openclaw
+      - openclaw_workspace:/workspace
+    depends_on:
+      openclaw-gateway:
+        condition: service_started
+      langgraph-api:
+        condition: service_started
+    entrypoint: ["node", "dist/index.js"]
+
+volumes:
+  openclaw_config:
+  openclaw_workspace:

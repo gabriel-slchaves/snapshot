@@ -1,0 +1,29 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/Napse-Digital/MedCortex.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+	vscode-merge-base = origin/main
+[branch "feature/platform-reproducible-baseline"]
+	remote = origin
+	merge = refs/heads/feature/platform-reproducible-baseline
+[branch "feature/data-tenant-integrity"]
+	remote = origin
+	merge = refs/heads/feature/data-tenant-integrity
+[branch "feature/security-platform-hardening"]
+	remote = origin
+	merge = refs/heads/feature/security-platform-hardening
+[branch "feature/security-http-hardening"]
+	remote = origin
+	merge = refs/heads/feature/security-http-hardening
+[branch "feature/security-observability-hardening"]
+	remote = origin
+	merge = refs/heads/feature/security-observability-hardening

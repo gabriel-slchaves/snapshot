@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:napse:schemas:recomendacao:v0",
+  "title": "Recomendação",
+  "description": "Contrato mínimo de uma proposta derivada de achados registrados.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "titulo": { "type": "string", "minLength": 1 },
+    "descricao": { "type": "string", "minLength": 1 },
+    "achados_relacionados": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "impacto": { "type": "string", "minLength": 1 },
+    "esforco": { "type": "string", "enum": ["baixo", "medio", "alto"] },
+    "risco": { "type": "string", "enum": ["critico", "alto", "medio", "baixo", "informativo"] },
+    "prioridade": { "type": "string", "enum": ["p0", "p1", "p2", "p3"] },
+    "status": { "type": "string", "enum": ["proposta", "aceita", "rejeitada", "planejada", "implementada"] },
+    "criado_em": { "type": "string", "format": "date-time" }
+  },
+  "required": [
+    "id",
+    "titulo",
+    "descricao",
+    "achados_relacionados",
+    "impacto",
+    "esforco",
+    "risco",
+    "prioridade",
+    "status",
+    "criado_em"
+  ]
+}

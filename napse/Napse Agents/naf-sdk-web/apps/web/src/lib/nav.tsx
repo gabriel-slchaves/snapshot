@@ -1,0 +1,36 @@
+// Configuração de navegação do control plane (sidebar).
+// Cada item: rótulo Napse-facing, rota e ícone lucide. Itens sem página ainda
+// ficam marcados como `soon` (renderizados como destino /dashboard placeholder).
+import {
+  Bot,
+  Calendar,
+  LayoutDashboard,
+  type LucideIcon,
+  MessageSquare,
+  Network,
+  Plug,
+  ScrollText,
+  Settings,
+  Sparkles,
+  Workflow,
+} from "lucide-react";
+
+export interface NavItem {
+  label: string;
+  href: string;
+  icon: LucideIcon;
+  soon?: boolean;
+}
+
+export const NAV_ITEMS: NavItem[] = [
+  { label: "Visão geral", href: "/dashboard", icon: LayoutDashboard },
+  { label: "Agentes", href: "/agents", icon: Bot },
+  { label: "Orquestração", href: "/orchestration", icon: Network, soon: true },
+  { label: "Agenda", href: "/agenda", icon: Calendar },
+  { label: "Chat", href: "/chat", icon: MessageSquare },
+  { label: "Fluxos", href: "/workflows", icon: Workflow },
+  { label: "Memória", href: "/memory", icon: Sparkles },
+  { label: "Integrações", href: "/integrations", icon: Plug },
+  { label: "Logs", href: "/logs", icon: ScrollText },
+  { label: "Configurações", href: "/settings", icon: Settings },
+];

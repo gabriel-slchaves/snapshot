@@ -1,0 +1,14 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/Napse-Digital/Naf-Sdk
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "codex/backend-cli-mcp-ci-memory"]
+	remote = origin
+	merge = refs/heads/codex/backend-cli-mcp-ci-memory
+	vscode-merge-base = origin/codex/backend-cli-mcp-ci-memory

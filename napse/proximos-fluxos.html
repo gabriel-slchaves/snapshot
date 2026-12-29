@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NAF — Próximos Fluxos (roadmap 60 dias)</title>
+<style>
+  :root{
+    --bg:#0f1411; --card:#171f1a; --card2:#1c2620; --border:#2a3a30;
+    --text:#e8f0ea; --muted:#9ab3a3; --green:#10b981; --mint:#6ee7b7;
+    --amber:#f59e0b; --red:#ef4444; --blue:#38bdf8; --purple:#c084fc;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font:15px/1.55 'Segoe UI',system-ui,sans-serif;padding:40px 24px;max-width:1180px;margin:0 auto}
+  h1{font-size:26px;margin-bottom:4px}
+  h1 .mark{color:var(--green)}
+  .sub{color:var(--muted);margin-bottom:36px;font-size:14px}
+  h2{font-size:18px;margin:44px 0 6px;color:var(--mint)}
+  .h2sub{color:var(--muted);font-size:13px;margin-bottom:18px}
+  .legend{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 26px;font-size:12.5px;color:var(--muted)}
+  .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+
+  /* timeline M1-M7 */
+  .timeline{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+  .mcard{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 12px;position:relative;display:flex;flex-direction:column}
+  .mcard::after{content:"›";position:absolute;right:-11px;top:42%;color:var(--green);font-size:20px;font-weight:700;z-index:2}
+  .mcard:last-child::after{display:none}
+  .mtag{font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--green)}
+  .mtitle{font-weight:600;font-size:13.5px;margin:4px 0 2px}
+  .mwhen{font-size:11px;color:var(--muted);margin-bottom:8px}
+  .missue{margin-top:auto;font-size:11px;color:var(--mint);background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.25);border-radius:999px;padding:2px 8px;align-self:flex-start}
+  ul.tasks{list-style:none;font-size:11.5px;color:var(--muted);margin-bottom:8px}
+  ul.tasks li{padding-left:14px;position:relative;margin-bottom:3px}
+  ul.tasks li::before{content:"";position:absolute;left:0;top:6px;width:7px;height:7px;border-radius:2px;border:1.5px solid var(--green)}
+
+  /* flow diagrams */
+  .flow{display:flex;align-items:stretch;gap:0;flex-wrap:wrap;margin:14px 0}
+  .node{background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:10px 14px;font-size:13px;min-width:120px;text-align:center;display:flex;flex-direction:column;justify-content:center}
+  .node b{font-size:13px}
+  .node small{color:var(--muted);font-size:11px}
+  .arrow{align-self:center;color:var(--green);padding:0 8px;font-size:18px;font-weight:700}
+  .node.llm{border-color:var(--purple)}
+  .node.mem{border-color:var(--green)}
+  .node.gate{border-color:var(--amber)}
+  .node.human{border-color:var(--blue)}
+  .node.out{border-color:var(--mint);background:rgba(16,185,129,.08)}
+
+  .branch{font-size:11.5px;color:var(--muted);margin:4px 0 0 6px}
+
+  /* status table */
+  table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
+  th,td{border:1px solid var(--border);padding:8px 12px;text-align:left}
+  th{background:var(--card);color:var(--mint);font-weight:600}
+  td{background:var(--card2)}
+  .ok{color:var(--green);font-weight:600}
+  .pend{color:var(--amber);font-weight:600}
+  .no{color:var(--red);font-weight:600}
+
+  .rule{background:var(--card);border:1px solid var(--green);border-radius:14px;padding:16px 20px;margin-top:40px;font-size:14px}
+  .rule b{color:var(--mint)}
+  @media(max-width:900px){.timeline{grid-template-columns:repeat(2,1fr)}.mcard::after{display:none}}
+</style>
+</head>
+<body>
+
+<h1><span class="mark">NAF</span> — Próximos fluxos</h1>
+<div class="sub">Roadmap de 60 dias (M1–M7) + fluxos-alvo dos primeiros agentes · gerado em 2026-06-09 a partir da auditoria do repositório · issues no Linear, projeto <b>NAF — Kernel &amp; MVP</b></div>
+
+<h2>1 · Linha do tempo M1 → M7</h2>
+<div class="h2sub">Critério de sucesso do período: um agente que chama um modelo, usa a memória, aparece no Langfuse e passa num eval que poderia reprovar.</div>
+
+<div class="timeline">
+  <div class="mcard"><span class="mtag">M1 · D+7</span><div class="mtitle">Baseline honesto</div><div class="mwhen">limpeza, sem feature</div>
+    <ul class="tasks"><li>fixtures → /v1/demo</li><li>evals fake removidos</li><li>AgentScope fora do contrato</li><li>stores opt-in + profiles</li></ul>
+    <span class="missue">NAPSE-36</span></div>
+  <div class="mcard"><span class="mtag">M2 · D+14</span><div class="mtitle">LLM + roteamento</div><div class="mwhen">1ª chamada real</div>
+    <ul class="tasks"><li>OpenRouterProvider</li><li>model-routing.yaml</li><li>teto de custo por run</li><li>pattern com LLM</li></ul>
+    <span class="missue">NAPSE-37</span></div>
+  <div class="mcard"><span class="mtag">M3 · D+21</span><div class="mtitle">Observabilidade</div><div class="mwhen">custo visível</div>
+    <ul class="tasks"><li>LangfuseTraceProvider</li><li>spans por nó</li><li>migration naf_events</li><li>custo persistido</li></ul>
+    <span class="missue">NAPSE-38</span></div>
+  <div class="mcard"><span class="mtag">M4 · D+30</span><div class="mtitle">knowledge-qa</div><div class="mwhen">1º agente real</div>
+    <ul class="tasks"><li>grafo c/ citações</li><li>sessions + messages</li><li>POST /ask</li><li>naf ask + MCP desc.</li></ul>
+    <span class="missue">NAPSE-15</span></div>
+  <div class="mcard"><span class="mtag">M5 · D+42</span><div class="mtitle">Evals reprovam</div><div class="mwhen">gate vira verdade</div>
+    <ul class="tasks"><li>eval runner (1 arquivo)</li><li>15–25 casos</li><li>baseline versionado</li><li>CI reprova de propósito</li></ul>
+    <span class="missue">NAPSE-30</span></div>
+  <div class="mcard"><span class="mtag">M6 · D+56</span><div class="mtitle">Auth + tenancy</div><div class="mwhen">multi-tenant real</div>
+    <ul class="tasks"><li>workspaces + api_keys</li><li>RLS em tudo</li><li>middleware tenant</li><li>CI isolamento</li></ul>
+    <span class="missue">NAPSE-10/11</span></div>
+  <div class="mcard"><span class="mtag">M7 · D+60</span><div class="mtitle">MCP + frontend</div><div class="mwhen">dogfooding inbound</div>
+    <ul class="tasks"><li>FastMCP servindo</li><li>memória via Claude</li><li>/memory /logs reais</li><li>/chat no agente</li><li>ADR stack c/ dados</li></ul>
+    <span class="missue">NAPSE-29/34</span></div>
+</div>
+
+<h2>2 · Fluxo-alvo: knowledge-qa (M4)</h2>
+<div class="h2sub">Primeiro fluxo ponta a ponta com valor real — toda peça já existe ou nasce em M2/M3.</div>
+<div class="flow">
+  <div class="node"><b>Pergunta</b><small>POST /ask · naf ask · /chat</small></div><span class="arrow">→</span>
+  <div class="node mem"><b>hybrid_search</b><small>NAF Memory (existe)</small></div><span class="arrow">→</span>
+  <div class="node mem"><b>context_pack</b><small>trust levels · sem quarentena</small></div><span class="arrow">→</span>
+  <div class="node llm"><b>LLM barato</b><small>task_class qa_internal · teto $0.05</small></div><span class="arrow">→</span>
+  <div class="node out"><b>Resposta + citações</b><small>source_path · ou "não sei"</small></div>
+</div>
+<div class="flow">
+  <div class="node"><b>cada run</b></div><span class="arrow">→</span>
+  <div class="node"><b>Session/Message</b><small>Postgres + RLS</small></div><span class="arrow">→</span>
+  <div class="node"><b>Langfuse</b><small>trace + custo</small></div><span class="arrow">→</span>
+  <div class="node gate"><b>Eval (M5)</b><small>groundedness ≥ 90% · pode reprovar</small></div>
+</div>
+
+<h2>3 · Fluxo de custo: roteamento de modelos (M2)</h2>
+<div class="h2sub">A tese econômica do NAF materializada — barato por default, escalação explícita, teto duro.</div>
+<div class="flow">
+  <div class="node"><b>Tarefa</b><small>declara task_class</small></div><span class="arrow">→</span>
+  <div class="node"><b>model-routing.yaml</b><small>default barato</small></div><span class="arrow">→</span>
+  <div class="node llm"><b>Modelo barato</b><small>resolve? fim</small></div><span class="arrow">→</span>
+  <div class="node gate"><b>Escalação?</b><small>decisão registrada (evento)</small></div><span class="arrow">→</span>
+  <div class="node llm"><b>Modelo maior</b><small>só alto valor cognitivo</small></div><span class="arrow">→</span>
+  <div class="node gate"><b>Teto USD</b><small>estourou ⇒ falha explícita</small></div>
+</div>
+
+<h2>4 · Fluxo de ativação de agente (M5+)</h2>
+<div class="h2sub">Regra NOF: se o eval não pode reprovar, o agente não existe.</div>
+<div class="flow">
+  <div class="node"><b>Manifesto</b><small>.napse/evals/agents/*.yaml</small></div><span class="arrow">→</span>
+  <div class="node"><b>Casos</b><small>15–25 reais</small></div><span class="arrow">→</span>
+  <div class="node"><b>Runner</b><small>exact · contains · judge</small></div><span class="arrow">→</span>
+  <div class="node gate"><b>Baseline</b><small>PASS que poderia ser FAIL</small></div><span class="arrow">→</span>
+  <div class="node out"><b>Ativação</b><small>mudou prompt/modelo ⇒ reexecuta</small></div>
+</div>
+
+<h2>5 · Pós-60 dias (ordem, não datas)</h2>
+<div class="flow">
+  <div class="node"><b>Kernel Services<br>+ runner</b><small>NAPSE-26</small></div><span class="arrow">→</span>
+  <div class="node"><b>/v1 com escrita</b><small>NAPSE-27</small></div><span class="arrow">→</span>
+  <div class="node"><b>MCP outbound</b><small>NAPSE-31</small></div><span class="arrow">→</span>
+  <div class="node"><b>Notion headless</b><small>NAPSE-33</small></div><span class="arrow">→</span>
+  <div class="node"><b>knowledge-mgmt<br>completo</b><small>NAPSE-28 · propõe, não sobrescreve</small></div><span class="arrow">→</span>
+  <div class="node gate"><b>GATE CortexOS</b><small>CI/CD + deploy + evals</small></div><span class="arrow">→</span>
+  <div class="node human"><b>MedCortex</b><small>NAPSE-17/18/19 · HITL sempre</small></div>
+</div>
+
+<h2>6 · Estado das peças (auditoria 2026-06-09)</h2>
+<table>
+  <tr><th>Peça</th><th>Estado</th><th>Vira real em</th></tr>
+  <tr><td>NAF Memory (Postgres SoT + RLS, hybrid search, adapters)</td><td class="ok">existe</td><td>embeddings reais: NAPSE-14</td></tr>
+  <tr><td>6 padrões LangGraph + Coordinator</td><td class="ok">existe (sem LLM)</td><td>M2</td></tr>
+  <tr><td>Contratos + paridade REST↔MCP (gate CI)</td><td class="ok">existe</td><td>—</td></tr>
+  <tr><td>Chamada LLM / roteamento de custo</td><td class="no">não existe</td><td>M2</td></tr>
+  <tr><td>Observabilidade (traces, custo)</td><td class="no">Noop</td><td>M3</td></tr>
+  <tr><td>Agente real / endpoint de escrita</td><td class="no">não existe</td><td>M4</td></tr>
+  <tr><td>Evals executáveis</td><td class="no">eram decorativos</td><td>M5</td></tr>
+  <tr><td>Auth / Workspace / RLS total</td><td class="no">não existe</td><td>M6</td></tr>
+  <tr><td>Servidor MCP</td><td class="pend">só descritores</td><td>M7</td></tr>
+  <tr><td>Frontend conectado</td><td class="pend">10 telas sobre mocks</td><td>M7</td></tr>
+  <tr><td>Canais, pagamentos, scheduler, low-code, verticais</td><td class="no">cortados de propósito</td><td>pós-gate</td></tr>
+</table>
+
+<div class="rule">
+  <b>Regra de construção:</b> mover peças de "não existe" para "existe" e drenar a fachada — nunca o contrário. Nenhuma camada nova sobre camada que ainda é cenografia. Modelos baratos por default; eval que não pode reprovar não é eval.
+</div>
+
+</body>
+</html>

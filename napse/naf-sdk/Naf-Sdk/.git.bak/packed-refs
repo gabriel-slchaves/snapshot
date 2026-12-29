@@ -1,0 +1,19 @@
+# pack-refs with: peeled fully-peeled sorted 
+627bca9da7c0893a3faaf5adb8a0d0bc0c3092c7 refs/remotes/origin/architecture/naf-general-agent-framework-chavess-toolkit
+50c24af5d5eb359111179e9dc016358bb42536e1 refs/remotes/origin/claude/frontend-coding-agent-console
+9acf92f569d3900128ca8fe146470baee2d006e5 refs/remotes/origin/codex/backend-cli-mcp-ci-memory
+6c737ec8bd1d7c26961e5476287207f226327757 refs/remotes/origin/docs/f4-agent-workflow-skills-sprint
+76b37eaeb8f1e48ca759e89396395dc0390c7269 refs/remotes/origin/feat/f4.1-skill-execution
+d48ab2887aca9bd33ff7bd6ad974898c5c9275d1 refs/remotes/origin/feat/f4.1-skill-registry
+644b7e3414ec49a7c3d622d3079b7cf4bdd8636d refs/remotes/origin/feat/f4.1-skill-schemas
+6480508c0e2ccf56e5bbc25be1a100215a947b4a refs/remotes/origin/feat/f4.2-audit-skill
+42441735e209d86050cc63b25399f339e54be77d refs/remotes/origin/feat/f4.2-context-skill
+7b1bef18e9c9efa5de17d72432d9ed31ca86f93a refs/remotes/origin/feat/f4.2-memory-skill
+6a23260471fe5e008865f0ad33e465cd17196868 refs/remotes/origin/feat/f4.2-policy-skill
+8812b51ed9bfd291d20b639e3f58483c4b10b21a refs/remotes/origin/feat/f4.2-policy-skill-implementation
+fb32997a822d79531d193ca861b18daac921aff3 refs/remotes/origin/feat/f4.2-search-skill
+0bb1d137ec5ee68b6c65c0b08e9a8f29c8714a3d refs/remotes/origin/feat/f4.2-tooling-skill
+51b0625b40696fd572ffb7ba88966c2e4885da97 refs/remotes/origin/feat/f4.3-workflow-compiler
+dc3d04e0a01e99238e07459db2200bb5078768fd refs/remotes/origin/feat/f4.3-workflow-definition-rag
+943b6de615bd28ff8bde7c2ad54fd893414806c0 refs/remotes/origin/feat/napse-local-platform-consolidation
+f3b6f4c253b399e5c5bcfe127b183d61d0a4d423 refs/remotes/origin/main

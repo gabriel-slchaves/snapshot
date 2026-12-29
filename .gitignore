@@ -1,0 +1,11 @@
+cat <<'EOF' >> .gitignore
+node_modules/
+.next/
+dist/
+.venv/
+__pycache__/
+.env
+.env.*
+EOF
+.git*.git.bak/
+napse/landing-page.zip

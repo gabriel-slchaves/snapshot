@@ -116,3 +116,13 @@ Critérios: identidade NAF preservada; mesmo contrato de missão; autorização 
 - LangGraph persistence: https://docs.langchain.com/oss/python/langgraph/persistence
 - ADR-0006 no Snapshot: https://github.com/gabriel-slchaves/snapshot/blob/main/napse/naf-sdk/Naf-Sdk/docs/adr/ADR-0006-langgraph-coding-agent.md
 - NAF master prompt: https://github.com/gabriel-slchaves/snapshot/blob/main/napse/naf-sdk/Naf-Sdk/docs/prompts/NAF_SDK_MASTER_PROMPT.md
+
+
+## 9. Cobertura das fontes externas de autoridade
+
+A tentativa de localizar no Notion as páginas canônicas citadas pelo master prompt (`NAF SDK — PRD`, `NAF SDK — Especificação Técnica`, `Arquitetura Técnica`, `Napse Core/NOF`) não retornou páginas correspondentes. A busca encontrou apenas uma página genérica "Welcome to Notion" para uma consulta mais ampla. Isso não prova que as páginas não existam; prova apenas que não estão acessíveis/indexadas pela conexão consultada nesta sessão.
+
+Não há ferramenta Linear exposta na conexão disponível nesta sessão. Portanto, NAPSE-30, NAPSE-15 e os comentários/decisões das issues não foram verificados.
+
+**Implicação:** o relatório P0 é uma reconciliação documental do conteúdo versionado no Snapshot e da documentação pública atual do LangChain. Não substitui o state-sync com Notion/Linear exigido pelo próprio NAF. As decisões de produto/arquitetura que dependem dessas fontes permanecem pendentes de confirmação.
+
